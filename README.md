@@ -217,6 +217,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [Weavestream Web](https://github.com/daemonless/weavestream-web) | Next.js web UI for Weavestream, an open-source self-hosted IT documentation and asset management platform. |
 | [Weavestream Worker](https://github.com/daemonless/weavestream-worker) | Background queue worker and scheduled task runner for Weavestream, an open-source self-hosted IT documentation and asset management platform. |
 | [WordCraft](https://github.com/daemonless/wordcraft) | Open-source, clean-room reimplementation of Microsoft Word in Rust, served as a WebAssembly web app on FreeBSD. |
+| [Yarr](https://github.com/daemonless/yarr) | Yet another RSS reader: lightweight, single-binary self-hosted web-based feed aggregator. |
 
 
 ### Utilities
