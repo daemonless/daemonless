@@ -60,6 +60,13 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [Weavestream](https://github.com/daemonless/weavestream) | Open-source, self-hosted IT documentation and asset management platform built around a relational knowledge model. |
 
 
+### Security
+
+| Image | Description |
+|-------|-------------|
+| [Keycloak](https://github.com/daemonless/keycloak) | Open source identity and access management with single sign-on, OpenID Connect, OAuth 2.0 and SAML. |
+
+
 ### 
 
 | Image | Description |
