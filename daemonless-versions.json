@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-11-28T20:41:00.018792Z",
+  "last_check": "2026-11-29T08:02:31.133445Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -82,10 +82,10 @@
       }
     },
     "bulwark-webmail": {
-      "upstream": "1.22.0"
+      "upstream": "1.22.1"
     },
     "cadcraft": {
-      "upstream": "v0.20.1"
+      "upstream": "v0.21.0"
     },
     "caddy": {
       "pkg": {
@@ -181,10 +181,10 @@
       }
     },
     "deckcraft": {
-      "upstream": "v0.19.1"
+      "upstream": "v0.20.0"
     },
     "designcraft": {
-      "upstream": "v0.21.1"
+      "upstream": "v0.22.0"
     },
     "dispatcharr": {
       "upstream": "v0.34.1"
@@ -218,7 +218,7 @@
       "upstream": "v2.1.0-stable"
     },
     "filmcraft": {
-      "upstream": "v0.20.1"
+      "upstream": "v0.21.0"
     },
     "forgejo": {
       "default": "15",
@@ -287,7 +287,7 @@
       }
     },
     "gridcraft": {
-      "upstream": "v0.19.1"
+      "upstream": "v0.20.0"
     },
     "grimmory": {
       "upstream": "v3.5.1"
@@ -517,7 +517,7 @@
       "upstream": "3.1.6.5079"
     },
     "lightcraft": {
-      "upstream": "v0.21.1"
+      "upstream": "v0.22.0"
     },
     "lldap": {
       "pkg": {
@@ -1061,7 +1061,7 @@
       "upstream": "4.0.20.3014"
     },
     "soundcraft": {
-      "upstream": "v0.20.1"
+      "upstream": "v0.21.0"
     },
     "sparkyfitness": {
       "upstream": "v1.12.1"
