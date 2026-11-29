@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-11-29T08:02:31.133445Z",
+  "last_check": "2026-11-29T21:01:56.730689Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -190,7 +190,7 @@
       "upstream": "v0.34.1"
     },
     "effectcraft": {
-      "upstream": "v0.25.1"
+      "upstream": "v0.26.0"
     },
     "emby": {
       "pkg": {
@@ -485,6 +485,17 @@
     },
     "kaneo": {
       "upstream": "v2.50.0"
+    },
+    "keycloak": {
+      "pkg": {
+        "aarch64": "26.8.2",
+        "amd64": "26.8.2"
+      },
+      "pkg-latest": {
+        "aarch64": "26.8.2",
+        "amd64": "26.8.2"
+      },
+      "upstream": "26.8.2"
     },
     "languagetool": {
       "pkg": {
@@ -1049,7 +1060,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.51.2"
+      "upstream": "v0.52.0"
     },
     "sonarr": {
       "pkg": {
@@ -1172,6 +1183,12 @@
     "trek": {
       "upstream": "5.2.2"
     },
+    "tuwunel": {
+      "pkg-latest": {
+        "amd64": "2.0.0"
+      },
+      "upstream": "v2.1.0"
+    },
     "ubooquity": {
       "upstream": "3.1.0"
     },
@@ -1247,13 +1264,13 @@
       }
     },
     "weavestream-api": {
-      "upstream": "v1.13.2"
+      "upstream": "v1.14.0"
     },
     "weavestream-web": {
-      "upstream": "v1.13.2"
+      "upstream": "v1.14.0"
     },
     "weavestream-worker": {
-      "upstream": "v1.13.2"
+      "upstream": "v1.14.0"
     },
     "woodpecker": {
       "upstream": "v3.21.0"
