@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-11-29T21:01:56.730689Z",
+  "last_check": "2026-11-30T09:09:23.220940Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -212,7 +212,7 @@
       }
     },
     "figcraft": {
-      "upstream": "v0.18.1"
+      "upstream": "v0.19.0"
     },
     "filebrowser-quantum": {
       "upstream": "v2.1.0-stable"
@@ -590,7 +590,7 @@
       "upstream": "26.11.3"
     },
     "n8n": {
-      "upstream": "2.49.8"
+      "upstream": "2.49.9"
     },
     "navidrome": {
       "pkg": {
@@ -1044,7 +1044,7 @@
         "aarch64": "4.53",
         "amd64": "4.53"
       },
-      "upstream": "4.55"
+      "upstream": "4.56"
     },
     "seerr": {
       "upstream": "v3.5.2"
@@ -1075,7 +1075,7 @@
       "upstream": "v0.21.0"
     },
     "sparkyfitness": {
-      "upstream": "v1.12.1"
+      "upstream": "v1.13.1"
     },
     "stalwart": {
       "pkg": {
@@ -1086,7 +1086,7 @@
         "aarch64": "1.0.3",
         "amd64": "1.0.3"
       },
-      "upstream": "v1.2.1"
+      "upstream": "v1.2.2"
     },
     "stirling-pdf": {
       "pkg": {
@@ -1221,7 +1221,7 @@
       "upstream": "1.37.5"
     },
     "vectorcraft": {
-      "upstream": "v0.24.1"
+      "upstream": "v0.25.0"
     },
     "versitygw": {
       "pkg": {
