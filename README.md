@@ -199,6 +199,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 |-------|-------------|
 | [AFFiNE](https://github.com/daemonless/affine) | AFFiNE is an open-source, privacy-first, local-first knowledge management and collaboration tool. |
 | [Actual Budget](https://github.com/daemonless/actual) | Self-hosted personal finance sync server (Actual Budget) on FreeBSD. |
+| [AgenDAV](https://github.com/daemonless/agendav) | A self-hosted CalDAV web client with a modern Google Calendar-like interface. Ships with an optional built-in Radicale CalDAV server or connects to your own (Radicale, Baikal, Nextcloud, DAViCal), with SQLite, PostgreSQL, MariaDB, or your own database. |
 | [Baby Buddy](https://github.com/daemonless/babybuddy) | Baby Buddy helps caregivers track sleep, feedings, diaper changes, tummy time and more, to learn about and predict baby's needs without (as much) guess work. |
 | [Bulwark Webmail](https://github.com/daemonless/bulwark-webmail) | Modern self-hosted webmail client for Stalwart Mail Server, powered by JMAP. |
 | [CADCraft](https://github.com/daemonless/cadcraft) | Open-source, clean-room AutoCAD-style computer-aided design and drafting in Rust, served as a WebAssembly web app on FreeBSD. |
