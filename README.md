@@ -256,6 +256,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [Paperless-ngx](https://github.com/daemonless/paperless-ngx) | A community-supported open-source document management system that transforms your physical documents into a searchable online archive so you can keep, well, less paper. |
 | [Playwright](https://github.com/daemonless/playwright) | Playwright (Chromium) on FreeBSD. Use as a base image for running browser tests. |
 | [SmokePing](https://github.com/daemonless/smokeping) | Network latency monitor with historical graphing — tracks round-trip times and packet loss to your hosts over time. |
+| [Starbase 80](https://github.com/daemonless/starbase-80) | A nice looking static homepage and app grid for your services and links, with zero client-side JavaScript and instant page loads. |
 | [Stirling-PDF](https://github.com/daemonless/stirling-pdf) | Locally hosted web application for performing various operations on PDF files — merge, split, compress, convert, OCR, and more. |
 | [Thelounge](https://github.com/daemonless/thelounge) | The self-hosted web IRC client on FreeBSD. |
 | [UniFi Network](https://github.com/daemonless/unifi) | Ubiquiti UniFi Network Application for managing UniFi access points, switches, and gateways. |
