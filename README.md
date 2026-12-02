@@ -146,6 +146,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [IPTVnator](https://github.com/daemonless/iptvnator) | Cross-platform IPTV player web app supporting M3U/M3U8 playlists, Xtream Codes, and Stalker portals. |
 | [Jellyfin](https://github.com/daemonless/jellyfin) | Volunteer-built media solution that puts you in control — stream to any device from your own server, with no strings attached. |
 | [Navidrome](https://github.com/daemonless/navidrome) | Modern Music Server and Streamer compatible with Subsonic/Airsonic. |
+| [NodeCast TV](https://github.com/daemonless/nodecast-tv) | Self-hosted web IPTV player for Live TV, Movies, and Series from Xtream Codes or M3U providers with EPG, server-side favorites, and FFmpeg transcoding. |
 | [Plex Media Server](https://github.com/daemonless/plex) | Personal media server that organizes and streams your movie, TV, and music collections to all your devices. |
 | [RetroAssembly](https://github.com/daemonless/retroassembly) | Personal retro game collection cabinet in your browser. Play NES, SNES, Genesis, GBA, and more. |
 | [Stump](https://github.com/daemonless/stump) | A free and open source comics, manga and digital book server with OPDS support. |
