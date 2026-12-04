@@ -113,7 +113,6 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [Sylve](https://github.com/daemonless/sylve) | Modern, open-source management platform for FreeBSD managing Virtual Machines (Bhyve), Jails, and ZFS storage. |
 | [Tailscale](https://github.com/daemonless/tailscale) | Zero-config mesh VPN built on WireGuard — securely connect your devices without port forwarding or firewall changes. |
 | [Traefik](https://github.com/daemonless/traefik) | Modern HTTP reverse proxy and load balancer on FreeBSD. |
-| [Tuwunel](https://github.com/daemonless/tuwunel) | High-performance Matrix homeserver written in Rust with embedded RocksDB storage, built from upstream source for FreeBSD. |
 | [Woodpecker CI](https://github.com/daemonless/woodpecker) | Lightweight CI/CD pipeline server with a built-in agent — integrates with Gitea, GitHub, and GitLab for automated builds and deployments. |
 | [lldap](https://github.com/daemonless/lldap) | This project is a lightweight authentication server that provides an opinionated, simplified LDAP interface for authentication. |
 | [zot](https://github.com/daemonless/zot) | Production-ready, vendor-neutral OCI image registry with a web UI, image search and vulnerability scanning. |
@@ -214,7 +213,6 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [Memos](https://github.com/daemonless/memos) | Open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. |
 | [ONLYOFFICE Document Server](https://github.com/daemonless/onlyoffice) | Standalone collaborative document, spreadsheet, and presentation editors (.docx, .xlsx, .pptx) for Nextcloud, Seafile, OwnCloud, and other WOPI/API hosts. For a complete office portal with users, files, Projects, CRM, and Calendar, see ONLYOFFICE Workspace. |
 | [ONLYOFFICE Workspace](https://github.com/daemonless/onlyoffice-workspace) | Self-hosted collaborative office workspace combining Documents, Projects, CRM, Mail, Calendar, People, Control Panel, and real-time ONLYOFFICE Document Server editors. |
-| [Outline](https://github.com/daemonless/outline) | A fast, collaborative knowledge base for your team, with rich-text documents, nested collections and full-text search. |
 | [Papra](https://github.com/daemonless/papra) | Minimalist self-hosted document management platform (Paperless alternative) on FreeBSD. |
 | [PdfCraft](https://github.com/daemonless/pdfcraft) | Open-source, clean-room reimplementation of Adobe Acrobat in Rust, served as a WebAssembly web app on FreeBSD. |
 | [Radicale](https://github.com/daemonless/radicale) | Radicale is a lightweight CalDAV (calendar, todo-lists) and CardDAV (contacts) server. |
