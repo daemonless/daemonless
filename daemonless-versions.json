@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-04T08:16:46.801802Z",
+  "last_check": "2026-12-04T19:41:01.774493Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -200,7 +200,7 @@
       "pkg-latest": {
         "amd64": "4.9.3.0_7"
       },
-      "upstream": "4.10.2.0"
+      "upstream": "4.10.3.0"
     },
     "erpnext": {
       "upstream": "15.128.0"
@@ -597,7 +597,7 @@
       "upstream": "26.11.3"
     },
     "n8n": {
-      "upstream": "2.50.6"
+      "upstream": "2.50.7"
     },
     "navidrome": {
       "pkg": {
@@ -843,8 +843,7 @@
       },
       "pkg-latest": {
         "amd64": "3.1.0.5799"
-      },
-      "upstream": "3.1.0.5799"
+      }
     },
     "python": {
       "type": "multi-version",
@@ -915,8 +914,7 @@
       },
       "pkg-latest": {
         "amd64": "7.0.3.10918"
-      },
-      "upstream": "7.0.3.10918"
+      }
     },
     "radicale": {
       "pkg": {
@@ -1284,7 +1282,7 @@
       "upstream": "v3.21.0"
     },
     "wordcraft": {
-      "upstream": "v0.19.1"
+      "upstream": "v0.20.0"
     },
     "yarr": {
       "upstream": "v2.9"
