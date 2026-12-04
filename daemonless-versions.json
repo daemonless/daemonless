@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-04T19:41:01.774493Z",
+  "last_check": "2026-12-04T21:19:40.769381Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -843,7 +843,8 @@
       },
       "pkg-latest": {
         "amd64": "3.1.0.5799"
-      }
+      },
+      "upstream": "3.1.0.5799"
     },
     "python": {
       "type": "multi-version",
@@ -914,7 +915,8 @@
       },
       "pkg-latest": {
         "amd64": "7.0.3.10918"
-      }
+      },
+      "upstream": "7.0.3.10918"
     },
     "radicale": {
       "pkg": {
@@ -1059,7 +1061,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.54.1"
+      "upstream": "v0.55.0"
     },
     "sonarr": {
       "pkg": {
@@ -1282,7 +1284,7 @@
       "upstream": "v3.21.0"
     },
     "wordcraft": {
-      "upstream": "v0.20.0"
+      "upstream": "v0.20.1"
     },
     "yarr": {
       "upstream": "v2.9"
