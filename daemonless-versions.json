@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-05T08:36:20.823779Z",
+  "last_check": "2026-12-05T11:34:20.875736Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -729,7 +729,7 @@
       "upstream": "v9.2.0"
     },
     "opencloud-radicale": {
-      "upstream": "v3.9.2"
+      "upstream": "v3.9.3"
     },
     "openobserve": {
       "upstream": "v1.2.0"
