@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-05T11:34:20.875736Z",
+  "last_check": "2026-12-05T21:02:16.992271Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -256,6 +256,9 @@
         "amd64": "13.2.0_1"
       }
     },
+    "freshrss": {
+      "upstream": "1.31.0"
+    },
     "garage": {
       "pkg": {
         "aarch64": "2.4.1",
@@ -421,7 +424,7 @@
         "aarch64": "0.168.0_3,1",
         "amd64": "0.168.0_3,1"
       },
-      "upstream": "v0.171.0"
+      "upstream": "v0.171.1"
     },
     "immich-cli": {
       "upstream": "3.4.2"
