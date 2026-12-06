@@ -65,6 +65,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 
 | Image | Description |
 |-------|-------------|
+| [Anubis](https://github.com/daemonless/anubis) | Weighs the soul of incoming HTTP requests using browser-based proof-of-work challenges to protect web apps from AI scrapers. |
 | [Keycloak](https://github.com/daemonless/keycloak) | Open source identity and access management with single sign-on, OpenID Connect, OAuth 2.0 and SAML. |
 
 
