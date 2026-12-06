@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-05T21:02:16.992271Z",
+  "last_check": "2026-12-06T08:25:06.132341Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -28,6 +28,17 @@
     },
     "agendav": {
       "upstream": "3.4.0"
+    },
+    "anubis": {
+      "pkg": {
+        "aarch64": "1.27.0_4",
+        "amd64": "1.27.0_4"
+      },
+      "pkg-latest": {
+        "aarch64": "1.28.1_1",
+        "amd64": "1.28.1_1"
+      },
+      "upstream": "v1.28.2"
     },
     "audiobookshelf": {
       "upstream": "v2.38.0"
@@ -766,7 +777,7 @@
       "upstream": "v0.23.2"
     },
     "photocraft": {
-      "upstream": "v0.23.1"
+      "upstream": "v0.24.1"
     },
     "plausible": {
       "upstream": "v3.2.2"
@@ -846,8 +857,7 @@
       },
       "pkg-latest": {
         "amd64": "3.1.0.5799"
-      },
-      "upstream": "3.1.0.5799"
+      }
     },
     "python": {
       "type": "multi-version",
@@ -918,8 +928,7 @@
       },
       "pkg-latest": {
         "amd64": "7.0.3.10918"
-      },
-      "upstream": "7.0.3.10918"
+      }
     },
     "radicale": {
       "pkg": {
@@ -1064,7 +1073,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.55.0"
+      "upstream": "v0.56.0"
     },
     "sonarr": {
       "pkg": {
