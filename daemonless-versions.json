@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-06T23:26:11.589427Z",
+  "last_check": "2026-12-07T09:10:50.923147Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -233,7 +233,7 @@
       "upstream": "v2.1.0-stable"
     },
     "filmcraft": {
-      "upstream": "v0.21.0"
+      "upstream": "v0.21.1"
     },
     "forgejo": {
       "default": "15",
@@ -611,7 +611,7 @@
       "upstream": "26.11.3"
     },
     "n8n": {
-      "upstream": "2.50.7"
+      "upstream": "2.50.8"
     },
     "navidrome": {
       "pkg": {
@@ -1171,7 +1171,7 @@
         "aarch64": "3.7.19_1",
         "amd64": "3.7.20"
       },
-      "upstream": "v3.8.0"
+      "upstream": "v3.8.1"
     },
     "transmission": {
       "pkg": {
@@ -1295,7 +1295,7 @@
       "upstream": "v3.21.0"
     },
     "wordcraft": {
-      "upstream": "v0.20.1"
+      "upstream": "v0.20.2"
     },
     "yarr": {
       "upstream": "v2.9"
