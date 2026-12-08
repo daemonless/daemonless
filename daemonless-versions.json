@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-07T09:10:50.923147Z",
+  "last_check": "2026-12-08T02:43:46.824319Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -18,7 +18,7 @@
         "aarch64": "0.107.79_4",
         "amd64": "0.107.79_4"
       },
-      "upstream": "v1.0.1"
+      "upstream": "v1.0.2"
     },
     "adguardhome-sync": {
       "upstream": "v0.10.2"
@@ -83,7 +83,7 @@
       "upstream": "v0.21.2"
     },
     "bichon": {
-      "upstream": "2.4.6"
+      "upstream": "2.4.8"
     },
     "blocky": {
       "pkg": {
@@ -170,7 +170,7 @@
       }
     },
     "code-server": {
-      "upstream": "4.146.0"
+      "upstream": "4.149.0"
     },
     "couchdb": {
       "pkg": {
@@ -413,7 +413,7 @@
       "upstream": "v2.8.5"
     },
     "home-assistant": {
-      "upstream": "2026.12.0"
+      "upstream": "2026.12.1"
     },
     "homepage": {
       "pkg": {
@@ -435,7 +435,7 @@
         "aarch64": "0.168.0_3,1",
         "amd64": "0.168.0_3,1"
       },
-      "upstream": "v0.171.1"
+      "upstream": "v0.171.2"
     },
     "immich-cli": {
       "upstream": "3.4.2"
@@ -592,7 +592,7 @@
       }
     },
     "materialcraft": {
-      "upstream": "v0.4.1"
+      "upstream": "v0.5.0"
     },
     "mealie": {
       "upstream": "v3.32.0"
@@ -777,7 +777,7 @@
       "upstream": "v0.23.2"
     },
     "photocraft": {
-      "upstream": "v0.24.2"
+      "upstream": "v0.24.3"
     },
     "plausible": {
       "upstream": "v3.2.2"
@@ -1056,7 +1056,7 @@
         "aarch64": "4.55",
         "amd64": "4.55"
       },
-      "upstream": "4.56"
+      "upstream": "4.57"
     },
     "seerr": {
       "upstream": "v3.5.2"
@@ -1072,7 +1072,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.57.0"
+      "upstream": "v0.58.0"
     },
     "sonarr": {
       "pkg": {
@@ -1098,7 +1098,7 @@
         "aarch64": "1.2.0",
         "amd64": "1.2.2"
       },
-      "upstream": "v1.2.3"
+      "upstream": "v1.2.4"
     },
     "starbase-80": {
       "upstream": "1.6.7"
@@ -1157,7 +1157,7 @@
       "upstream": "v2.19.1"
     },
     "texturecraft": {
-      "upstream": "v0.7.0"
+      "upstream": "v0.7.1"
     },
     "thelounge": {
       "upstream": "v4.5.2"
@@ -1236,7 +1236,7 @@
       "upstream": "1.37.5"
     },
     "vectorcraft": {
-      "upstream": "v0.25.2"
+      "upstream": "v0.25.3"
     },
     "versitygw": {
       "pkg": {
