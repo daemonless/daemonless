@@ -6,6 +6,7 @@ manifests, as static JSON on GitHub Pages.
 
 - **URL:** `https://catalog.daemonless.io/v1/daemonless/catalog.json`
   (all sources: `https://catalog.daemonless.io/v1/sources.json`)
+- **Directory:** `https://catalog.daemonless.io/v1/catalogs.json` (`static/v1/catalogs.json`, known official and community catalogs listed in fjord)
 - **In fjord:** Settings → Catalogs → `https://catalog.daemonless.io/v1/daemonless`
 
 `sources.yaml` says what to scan and how to brand it; `CNAME` and `icon.svg`

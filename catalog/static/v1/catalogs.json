@@ -1,0 +1,50 @@
+{
+  "version": "1",
+  "catalogs": [
+    {
+      "id": "daemonless",
+      "name": "daemonless",
+      "description": "FreeBSD-native OCI containers, stacks, and appliances.",
+      "maintainer": "https://daemonless.io",
+      "url": "https://catalog.daemonless.io/v1/daemonless",
+      "icon": "https://catalog.daemonless.io/v1/daemonless/icon.svg",
+      "os": [
+        "freebsd",
+        "linux"
+      ],
+      "engines": [
+        "podman",
+        "appjail"
+      ]
+    },
+    {
+      "id": "appjail-makejails",
+      "name": "AppJail Makejails",
+      "description": "Community FreeBSD OCI images and Makejail templates.",
+      "maintainer": "https://github.com/AppJail-makejails",
+      "url": "https://appjail-makejails.github.io/central/v1/AppJail",
+      "icon": "https://appjail-makejails.github.io/central/v1/AppJail/icon.png",
+      "os": [
+        "freebsd"
+      ],
+      "engines": [
+        "appjail",
+        "podman"
+      ]
+    },
+    {
+      "id": "linuxserver",
+      "name": "linuxserver",
+      "description": "Install-tested LinuxServer.io containers for Linux hosts.",
+      "maintainer": "https://www.linuxserver.io",
+      "url": "https://catalog.daemonless.io/v1/linuxserver",
+      "icon": "https://catalog.daemonless.io/v1/linuxserver/icon.svg",
+      "os": [
+        "linux"
+      ],
+      "engines": [
+        "podman"
+      ]
+    }
+  ]
+}
