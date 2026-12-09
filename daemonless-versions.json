@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-08T19:15:38.978989Z",
+  "last_check": "2026-12-09T12:08:43.165876Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -170,7 +170,7 @@
       }
     },
     "code-server": {
-      "upstream": "4.149.0"
+      "upstream": "4.149.1"
     },
     "couchdb": {
       "pkg": {
@@ -214,7 +214,7 @@
       "upstream": "4.10.3.0"
     },
     "erpnext": {
-      "upstream": "15.128.0"
+      "upstream": "15.129.0"
     },
     "ffmpeg": {
       "pkg": {
@@ -624,7 +624,7 @@
       }
     },
     "netbox": {
-      "upstream": "v4.7.6"
+      "upstream": "v4.7.7"
     },
     "nextcloud": {
       "pkg": {
@@ -746,7 +746,7 @@
       "upstream": "v3.9.3"
     },
     "openobserve": {
-      "upstream": "v1.2.0"
+      "upstream": "v1.3.0-rc1"
     },
     "openspeedtest": {
       "upstream": "v2.0.9"
@@ -777,7 +777,7 @@
       "upstream": "v0.23.2"
     },
     "photocraft": {
-      "upstream": "v0.24.3"
+      "upstream": "v0.24.4"
     },
     "plausible": {
       "upstream": "v3.2.2"
@@ -857,7 +857,8 @@
       },
       "pkg-latest": {
         "amd64": "3.1.0.5799"
-      }
+      },
+      "upstream": "3.1.0.5799"
     },
     "python": {
       "type": "multi-version",
@@ -925,7 +926,8 @@
       },
       "pkg-latest": {
         "amd64": "7.0.3.10918"
-      }
+      },
+      "upstream": "7.0.3.10918"
     },
     "radicale": {
       "pkg": {
@@ -1070,7 +1072,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.58.0"
+      "upstream": "v0.59.0"
     },
     "sonarr": {
       "pkg": {
