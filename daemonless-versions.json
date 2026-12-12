@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-11T15:58:06.039890Z",
+  "last_check": "2026-12-12T10:02:32.970636Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -83,7 +83,7 @@
       "upstream": "v0.21.2"
     },
     "bichon": {
-      "upstream": "2.4.8"
+      "upstream": "2.4.9"
     },
     "blocky": {
       "pkg": {
@@ -307,7 +307,7 @@
       "upstream": "v0.20.0"
     },
     "grimmory": {
-      "upstream": "v3.5.1"
+      "upstream": "v3.6.0"
     },
     "haproxy": {
       "default": "3.4",
@@ -433,7 +433,7 @@
         "aarch64": "0.168.0_3,1",
         "amd64": "0.168.0_3,1"
       },
-      "upstream": "v0.172.0"
+      "upstream": "v0.172.1"
     },
     "immich-cli": {
       "upstream": "3.4.2"
@@ -1082,7 +1082,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.61.0"
+      "upstream": "v0.62.0"
     },
     "sonarr": {
       "pkg": {
@@ -1153,7 +1153,7 @@
         "aarch64": "1.104.7_1",
         "amd64": "1.106.4"
       },
-      "upstream": "v1.106.4"
+      "upstream": "v1.106.5"
     },
     "tautulli": {
       "pkg": {
