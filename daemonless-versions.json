@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-13T22:27:18.137558Z",
+  "last_check": "2026-12-14T15:03:18.830071Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -293,6 +293,9 @@
       },
       "upstream": "v0.8.8"
     },
+    "go2rtc": {
+      "upstream": "v1.10.0"
+    },
     "grafana": {
       "pkg": {
         "aarch64": "13.1.1_7",
@@ -434,7 +437,7 @@
         "aarch64": "0.168.0_3,1",
         "amd64": "0.168.0_4,1"
       },
-      "upstream": "v0.172.2"
+      "upstream": "v0.172.3"
     },
     "immich-cli": {
       "upstream": "3.4.2"
@@ -536,7 +539,7 @@
         "aarch64": "26.11.0_1,1",
         "amd64": "26.11.0_1,1"
       },
-      "upstream": "26.11.0"
+      "upstream": "26.12.0"
     },
     "lidarr": {
       "pkg": {
@@ -548,7 +551,7 @@
       "upstream": "3.1.6.5079"
     },
     "lightcraft": {
-      "upstream": "v0.22.0"
+      "upstream": "v0.23.0"
     },
     "lldap": {
       "pkg": {
@@ -623,7 +626,7 @@
       "upstream": "1.3.2"
     },
     "n8n": {
-      "upstream": "2.50.9"
+      "upstream": "2.50.11"
     },
     "navidrome": {
       "pkg": {
@@ -1023,7 +1026,7 @@
         "aarch64": "5.1.3",
         "amd64": "5.1.3"
       },
-      "upstream": "5.1.3"
+      "upstream": "5.2.0"
     },
     "samba": {
       "default": "424",
@@ -1084,7 +1087,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.63.0"
+      "upstream": "v0.64.0"
     },
     "sonarr": {
       "pkg": {
@@ -1110,7 +1113,7 @@
         "aarch64": "1.2.2",
         "amd64": "1.2.4"
       },
-      "upstream": "v1.2.4"
+      "upstream": "v1.3.0"
     },
     "starbase-80": {
       "upstream": "1.6.7"
@@ -1124,7 +1127,7 @@
         "aarch64": "3.4.0",
         "amd64": "3.4.0"
       },
-      "upstream": "v3.6.0"
+      "upstream": "v3.6.1"
     },
     "stump": {
       "upstream": "v0.1.14"
