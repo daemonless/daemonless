@@ -50,6 +50,13 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [code-server](https://github.com/daemonless/code-server) | VS Code in the browser — run a full development environment on your FreeBSD server and access it from anywhere. |
 
 
+### Media & Photos
+
+| Image | Description |
+|-------|-------------|
+| [go2rtc](https://github.com/daemonless/go2rtc) | Ultimate camera streaming application with support for RTSP, RTMP, HTTP-FLV, WebRTC, MSE, HLS, MP4, MJPEG, HomeKit, and FFmpeg. |
+
+
 ### Monitoring
 
 | Image | Description |
