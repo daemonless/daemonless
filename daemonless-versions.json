@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-14T15:03:18.830071Z",
+  "last_check": "2026-12-15T10:05:16.733886Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -626,7 +626,7 @@
       "upstream": "1.3.2"
     },
     "n8n": {
-      "upstream": "2.50.11"
+      "upstream": "2.50.12"
     },
     "navidrome": {
       "pkg": {
@@ -783,7 +783,7 @@
       "upstream": "1.13.0"
     },
     "paperless-ngx": {
-      "upstream": "v3.6.0"
+      "upstream": "v3.6.1"
     },
     "papra": {
       "upstream": "26.7.1"
@@ -1071,7 +1071,7 @@
         "aarch64": "4.55",
         "amd64": "4.55_1"
       },
-      "upstream": "4.57"
+      "upstream": "4.58"
     },
     "seerr": {
       "upstream": "v3.5.2"
@@ -1087,7 +1087,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.64.0"
+      "upstream": "v0.65.0"
     },
     "sonarr": {
       "pkg": {
@@ -1158,7 +1158,7 @@
         "aarch64": "1.104.7_1",
         "amd64": "1.106.4_1"
       },
-      "upstream": "v1.106.5"
+      "upstream": "v1.106.6"
     },
     "tautulli": {
       "pkg": {
