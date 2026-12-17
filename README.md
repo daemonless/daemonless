@@ -74,6 +74,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 
 | Image | Description |
 |-------|-------------|
+| [Technitium DNS Server](https://github.com/daemonless/technitium-dns) | Authoritative and recursive DNS server with network-wide ad blocking, DNS-over-HTTPS, DNS-over-TLS, built-in DHCP, and a web console. |
 | [UniFi OS Server](https://github.com/daemonless/unifi-os-server) | Highly experimental: Ubiquiti UniFi OS Server on FreeBSD — runs the full UniFi management stack (unifi-core, UniFi Network) using FreeBSD jails and linuxulator. |
 
 
