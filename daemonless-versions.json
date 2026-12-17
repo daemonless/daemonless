@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-17T06:47:01.620097Z",
+  "last_check": "2026-12-17T13:56:21.766594Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -99,7 +99,7 @@
       "upstream": "1.23.0"
     },
     "cadcraft": {
-      "upstream": "v0.21.0"
+      "upstream": "v0.22.1"
     },
     "caddy": {
       "pkg": {
@@ -169,7 +169,7 @@
       }
     },
     "code-server": {
-      "upstream": "4.150.0"
+      "upstream": "4.151.0"
     },
     "couchdb": {
       "pkg": {
@@ -633,7 +633,7 @@
       "upstream": "1.3.2"
     },
     "n8n": {
-      "upstream": "2.50.14"
+      "upstream": "2.50.15"
     },
     "navidrome": {
       "pkg": {
@@ -800,7 +800,7 @@
       "upstream": "1.13.0"
     },
     "paperless-ngx": {
-      "upstream": "v3.6.1"
+      "upstream": "v3.6.2"
     },
     "papra": {
       "upstream": "26.7.1"
