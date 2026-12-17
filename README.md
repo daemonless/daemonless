@@ -55,6 +55,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 
 | Image | Description |
 |-------|-------------|
+| [BirdNET-Go](https://github.com/daemonless/birdnet-go) | Self-hosted realtime soundscape analyzer for birds and wildlife powered by BirdNET, ONNX Runtime, and OpenVINO. |
 | [go2rtc](https://github.com/daemonless/go2rtc) | Ultimate camera streaming application with support for RTSP, RTMP, HTTP-FLV, WebRTC, MSE, HLS, MP4, MJPEG, HomeKit, and FFmpeg. |
 
 
