@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-16T21:31:48.096616Z",
+  "last_check": "2026-12-17T06:47:01.620097Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -216,7 +216,7 @@
       "upstream": "4.10.3.0"
     },
     "erpnext": {
-      "upstream": "15.129.1"
+      "upstream": "15.129.2"
     },
     "ffmpeg": {
       "pkg": {
@@ -1175,7 +1175,7 @@
         "aarch64": "1.104.7_1",
         "amd64": "1.106.4_1"
       },
-      "upstream": "v1.106.6"
+      "upstream": "v1.106.7"
     },
     "tautulli": {
       "pkg": {
@@ -1187,6 +1187,9 @@
         "amd64": "2.18.1_1"
       },
       "upstream": "v2.19.2"
+    },
+    "technitium-dns": {
+      "upstream": "v15.6.2"
     },
     "texturecraft": {
       "upstream": "v0.7.3"
