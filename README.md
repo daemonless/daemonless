@@ -41,7 +41,6 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [OpenSearch](https://github.com/daemonless/opensearch) | Open-source distributed search and analytics engine for log analytics, real-time application monitoring, and full-text search. |
 | [PostgreSQL](https://github.com/daemonless/postgres) | The World's Most Advanced Open Source Relational Database on FreeBSD. |
 | [PostgreSQL (CloudNativePG)](https://github.com/daemonless/cnpg-postgres) | PostgreSQL on FreeBSD, compatible with the CloudNativePG Kubernetes operator. Includes pgvector, pgaudit, and pg_failover_slots. |
-| [Redis](https://github.com/daemonless/redis) | Redis key-value store on FreeBSD. |
 
 
 ### DevOps
@@ -168,10 +167,10 @@ Native FreeBSD OCI container images for self-hosted applications.
 
 | Image | Description |
 |-------|-------------|
+| [Audiobookshelf](https://github.com/daemonless/audiobookshelf) | Self-hosted audiobook and podcast server. |
 | [Calibre-Web](https://github.com/daemonless/calibre-web) | Calibre-Web is a web app providing a clean interface for browsing, reading, and downloading eBooks using an existing or new Calibre database. |
 | [Emby](https://github.com/daemonless/emby) | Personal media server with apps on just about every device. |
 | [IPTVnator](https://github.com/daemonless/iptvnator) | Cross-platform IPTV player web app supporting M3U/M3U8 playlists, Xtream Codes, and Stalker portals. |
-| [Jellyfin](https://github.com/daemonless/jellyfin) | Volunteer-built media solution that puts you in control — stream to any device from your own server, with no strings attached. |
 | [Navidrome](https://github.com/daemonless/navidrome) | Modern Music Server and Streamer compatible with Subsonic/Airsonic. |
 | [NodeCast TV](https://github.com/daemonless/nodecast-tv) | Self-hosted web IPTV player for Live TV, Movies, and Series from Xtream Codes or M3U providers with EPG, server-side favorites, and FFmpeg transcoding. |
 | [Plex Media Server](https://github.com/daemonless/plex) | Personal media server that organizes and streams your movie, TV, and music collections to all your devices. |
@@ -286,6 +285,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [Starbase 80](https://github.com/daemonless/starbase-80) | A nice looking static homepage and app grid for your services and links, with zero client-side JavaScript and instant page loads. |
 | [Stirling-PDF](https://github.com/daemonless/stirling-pdf) | Locally hosted web application for performing various operations on PDF files — merge, split, compress, convert, OCR, and more. |
 | [Thelounge](https://github.com/daemonless/thelounge) | The self-hosted web IRC client on FreeBSD. |
+| [UniFi Network](https://github.com/daemonless/unifi) | Ubiquiti UniFi Network Application for managing UniFi access points, switches, and gateways. |
 | [Uptime Kuma](https://github.com/daemonless/uptime-kuma) | Self-hosted uptime monitoring tool with a beautiful dashboard, status pages, and multi-channel notifications. |
 | [Vaultwarden](https://github.com/daemonless/vaultwarden) | Lightweight Bitwarden-compatible password manager server — self-host your passwords, secrets, and secure notes. |
 | [Versitygw](https://github.com/daemonless/versitygw) | Versitygw on FreeBSD. |
