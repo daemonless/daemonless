@@ -41,6 +41,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [OpenSearch](https://github.com/daemonless/opensearch) | Open-source distributed search and analytics engine for log analytics, real-time application monitoring, and full-text search. |
 | [PostgreSQL](https://github.com/daemonless/postgres) | The World's Most Advanced Open Source Relational Database on FreeBSD. |
 | [PostgreSQL (CloudNativePG)](https://github.com/daemonless/cnpg-postgres) | PostgreSQL on FreeBSD, compatible with the CloudNativePG Kubernetes operator. Includes pgvector, pgaudit, and pg_failover_slots. |
+| [Redis](https://github.com/daemonless/redis) | Redis key-value store on FreeBSD. |
 
 
 ### DevOps
@@ -171,6 +172,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [Calibre-Web](https://github.com/daemonless/calibre-web) | Calibre-Web is a web app providing a clean interface for browsing, reading, and downloading eBooks using an existing or new Calibre database. |
 | [Emby](https://github.com/daemonless/emby) | Personal media server with apps on just about every device. |
 | [IPTVnator](https://github.com/daemonless/iptvnator) | Cross-platform IPTV player web app supporting M3U/M3U8 playlists, Xtream Codes, and Stalker portals. |
+| [Jellyfin](https://github.com/daemonless/jellyfin) | Volunteer-built media solution that puts you in control — stream to any device from your own server, with no strings attached. |
 | [Navidrome](https://github.com/daemonless/navidrome) | Modern Music Server and Streamer compatible with Subsonic/Airsonic. |
 | [NodeCast TV](https://github.com/daemonless/nodecast-tv) | Self-hosted web IPTV player for Live TV, Movies, and Series from Xtream Codes or M3U providers with EPG, server-side favorites, and FFmpeg transcoding. |
 | [Plex Media Server](https://github.com/daemonless/plex) | Personal media server that organizes and streams your movie, TV, and music collections to all your devices. |
