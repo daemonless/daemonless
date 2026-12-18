@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-17T22:39:02.524359Z",
+  "last_check": "2026-12-18T06:04:11.256353Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -283,7 +283,7 @@
       }
     },
     "gitea": {
-      "upstream": "v28.4.0"
+      "upstream": "v28.5.0"
     },
     "glance": {
       "pkg": {
@@ -806,6 +806,9 @@
     "pdfcraft": {
       "upstream": "v0.23.2"
     },
+    "perchframe": {
+      "upstream": "0.1.0-rc1"
+    },
     "photocraft": {
       "upstream": "v0.24.6"
     },
@@ -813,7 +816,7 @@
       "upstream": "v3.2.2"
     },
     "playwright": {
-      "upstream": "1.66.0"
+      "upstream": "1.66.1"
     },
     "plex": {
       "upstream": "1.43.6.11212-fa660d0cd"
@@ -1141,7 +1144,7 @@
         "aarch64": "3.4.0",
         "amd64": "3.4.0"
       },
-      "upstream": "v3.6.1"
+      "upstream": "v3.6.2"
     },
     "stump": {
       "upstream": "v0.1.16"
@@ -1189,7 +1192,7 @@
       "upstream": "v15.6.2"
     },
     "texturecraft": {
-      "upstream": "v0.7.3"
+      "upstream": "v0.7.4"
     },
     "thelounge": {
       "upstream": "v4.5.2"
