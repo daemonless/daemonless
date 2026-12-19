@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-19T12:55:03.300217Z",
+  "last_check": "2026-12-19T17:30:11.431158Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -814,7 +814,7 @@
       "upstream": "v0.23.2"
     },
     "perchframe": {
-      "upstream": "0.1.0-rc1"
+      "upstream": "0.1.0-rc2"
     },
     "photocraft": {
       "upstream": "v0.24.6"
