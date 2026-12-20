@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-19T21:51:42.700676Z",
+  "last_check": "2026-12-20T05:49:18.288912Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -204,7 +204,7 @@
       "upstream": "v0.20.0"
     },
     "designcraft": {
-      "upstream": "v0.22.0"
+      "upstream": "v0.23.0"
     },
     "dispatcharr": {
       "upstream": "v0.34.1"
@@ -466,6 +466,12 @@
           "pkg": {
             "aarch64": "18.7",
             "amd64": "18.7"
+          }
+        },
+        "19": {
+          "pkg": {
+            "aarch64": "19.0_1",
+            "amd64": "19.0_1"
           }
         }
       }
@@ -814,7 +820,7 @@
       "upstream": "v0.23.2"
     },
     "perchframe": {
-      "upstream": "0.1.0-rc3"
+      "upstream": "0.1.0-rc4"
     },
     "photocraft": {
       "upstream": "v0.24.6"
