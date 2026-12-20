@@ -48,6 +48,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 
 | Image | Description |
 |-------|-------------|
+| [Woodpecker CI](https://github.com/daemonless/woodpecker) | Lightweight CI/CD pipeline server with a built-in agent, integrating with Forgejo, Gitea, GitHub, and GitLab for automated builds and deployments. |
 | [code-server](https://github.com/daemonless/code-server) | VS Code in the browser — run a full development environment on your FreeBSD server and access it from anywhere. |
 
 
@@ -142,7 +143,6 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [Tailscale](https://github.com/daemonless/tailscale) | Zero-config mesh VPN built on WireGuard — securely connect your devices without port forwarding or firewall changes. |
 | [Traefik](https://github.com/daemonless/traefik) | Modern HTTP reverse proxy and load balancer on FreeBSD. |
 | [Tuwunel](https://github.com/daemonless/tuwunel) | High-performance Matrix homeserver written in Rust with embedded RocksDB storage, built from upstream source for FreeBSD. |
-| [Woodpecker CI](https://github.com/daemonless/woodpecker) | Lightweight CI/CD pipeline server with a built-in agent — integrates with Gitea, GitHub, and GitLab for automated builds and deployments. |
 | [lldap](https://github.com/daemonless/lldap) | This project is a lightweight authentication server that provides an opinionated, simplified LDAP interface for authentication. |
 | [zot](https://github.com/daemonless/zot) | Production-ready, vendor-neutral OCI image registry with a web UI, image search and vulnerability scanning. |
 
