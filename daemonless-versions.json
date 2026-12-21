@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-20T22:04:10.547499Z",
+  "last_check": "2026-12-21T06:35:07.788280Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -38,7 +38,7 @@
         "aarch64": "1.28.1_2",
         "amd64": "1.28.1_2"
       },
-      "upstream": "v1.29.0"
+      "upstream": "v1.29.1"
     },
     "audiobookshelf": {
       "upstream": "v3.0.0"
@@ -143,7 +143,7 @@
       },
       "pkg-latest": {
         "aarch64": "26.8.19.9",
-        "amd64": "26.8.20.9"
+        "amd64": "26.8.21.10"
       }
     },
     "cloudflared": {
@@ -207,7 +207,7 @@
       "upstream": "v0.23.0"
     },
     "dispatcharr": {
-      "upstream": "v0.34.1"
+      "upstream": "v0.35.0"
     },
     "effectcraft": {
       "upstream": "v0.27.0"
@@ -285,7 +285,7 @@
       },
       "pkg-latest": {
         "aarch64": "2.4.1_1",
-        "amd64": "2.4.1_2"
+        "amd64": "2.6.0"
       }
     },
     "gitea": {
@@ -555,7 +555,7 @@
       },
       "pkg-latest": {
         "aarch64": "26.11.0_1,1",
-        "amd64": "26.12.1,1"
+        "amd64": "26.12.2,1"
       },
       "upstream": "26.12.2"
     },
@@ -691,7 +691,7 @@
           },
           "pkg-latest": {
             "aarch64": "8.4.28_1",
-            "amd64": "8.4.28_1"
+            "amd64": "8.4.29"
           }
         },
         "85": {
@@ -701,7 +701,7 @@
           },
           "pkg-latest": {
             "aarch64": "8.5.13_1",
-            "amd64": "8.5.13_1"
+            "amd64": "8.5.14"
           }
         },
         "86": {
@@ -711,7 +711,7 @@
           },
           "pkg-latest": {
             "aarch64": "8.6.0_1",
-            "amd64": "8.6.0_1"
+            "amd64": "8.6.1"
           }
         }
       }
@@ -808,7 +808,7 @@
       "upstream": "2026-05-19"
     },
     "outline": {
-      "upstream": "1.13.0"
+      "upstream": "1.14.0"
     },
     "paperless-ngx": {
       "upstream": "v3.6.2"
@@ -890,7 +890,7 @@
     "prosody": {
       "pkg": {
         "aarch64": "13.0.8",
-        "amd64": "13.0.8"
+        "amd64": "13.0.9"
       },
       "pkg-latest": {
         "aarch64": "13.0.8",
@@ -1102,7 +1102,7 @@
         "aarch64": "4.55_1",
         "amd64": "4.55_1"
       },
-      "upstream": "4.58"
+      "upstream": "4.59"
     },
     "seerr": {
       "upstream": "v3.5.2"
@@ -1187,7 +1187,7 @@
       },
       "pkg-latest": {
         "aarch64": "1.106.4_1",
-        "amd64": "1.106.6"
+        "amd64": "1.106.7"
       },
       "upstream": "v1.106.7"
     },
@@ -1218,7 +1218,7 @@
       },
       "pkg-latest": {
         "aarch64": "3.7.21_1",
-        "amd64": "3.7.21_1"
+        "amd64": "3.7.23"
       },
       "upstream": "v3.8.3"
     },
@@ -1249,7 +1249,7 @@
     },
     "tuwunel": {
       "pkg-latest": {
-        "amd64": "2.1.0_1"
+        "amd64": "2.1.1"
       },
       "upstream": "v2.1.1"
     },
@@ -1328,13 +1328,13 @@
       }
     },
     "weavestream-api": {
-      "upstream": "v1.18.0"
+      "upstream": "v1.19.0"
     },
     "weavestream-web": {
-      "upstream": "v1.18.0"
+      "upstream": "v1.19.0"
     },
     "weavestream-worker": {
-      "upstream": "v1.18.0"
+      "upstream": "v1.19.0"
     },
     "woodpecker": {
       "pkg-latest": {
