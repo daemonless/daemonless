@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-22T14:45:20.028229Z",
+  "last_check": "2026-12-22T23:41:00.346341Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -41,7 +41,7 @@
       "upstream": "v1.29.1"
     },
     "audiobookshelf": {
-      "upstream": "v3.0.0"
+      "upstream": "v3.0.1"
     },
     "authelia-server": {
       "pkg": {
@@ -421,7 +421,7 @@
       "upstream": "0.29.9"
     },
     "heimdall": {
-      "upstream": "v2.8.7"
+      "upstream": "v2.8.8"
     },
     "home-assistant": {
       "upstream": "2026.12.3"
@@ -445,7 +445,7 @@
         "aarch64": "0.168.0_4,1",
         "amd64": "0.168.0_4,1"
       },
-      "upstream": "v0.172.4"
+      "upstream": "v0.173.0"
     },
     "immich-cli": {
       "upstream": "4.0.1"
@@ -658,7 +658,7 @@
       }
     },
     "netbox": {
-      "upstream": "v4.7.7"
+      "upstream": "v4.7.8"
     },
     "nextcloud": {
       "pkg": {
@@ -1119,7 +1119,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.69.1"
+      "upstream": "v0.69.2"
     },
     "sonarr": {
       "pkg": {
