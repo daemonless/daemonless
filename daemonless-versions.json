@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-23T14:31:37.060320Z",
+  "last_check": "2026-12-23T23:38:59.026104Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -102,7 +102,7 @@
       }
     },
     "bulwark-webmail": {
-      "upstream": "1.25.0"
+      "upstream": "1.25.1"
     },
     "cadcraft": {
       "upstream": "v0.22.1"
@@ -207,7 +207,7 @@
       "upstream": "v0.23.0"
     },
     "dispatcharr": {
-      "upstream": "v0.35.0"
+      "upstream": "v0.35.1"
     },
     "effectcraft": {
       "upstream": "v0.27.0"
@@ -784,6 +784,17 @@
     "onlyoffice-workspace": {
       "upstream": "12.9.1"
     },
+    "openbao": {
+      "pkg": {
+        "aarch64": "2.6.2_5",
+        "amd64": "2.6.2_5"
+      },
+      "pkg-latest": {
+        "aarch64": "2.6.2_5",
+        "amd64": "2.6.2_5"
+      },
+      "upstream": "v2.7.4"
+    },
     "opencloud": {
       "upstream": "v9.3.0"
     },
@@ -985,7 +996,7 @@
       "pkg-latest": {
         "amd64": "7.0.3.10918"
       },
-      "upstream": "7.0.3.10918"
+      "upstream": "7.1.2.11103"
     },
     "radicale": {
       "pkg": {
@@ -1056,6 +1067,9 @@
     },
     "retroassembly": {
       "upstream": "v7.260719.1051"
+    },
+    "romm": {
+      "upstream": "5.5.2"
     },
     "rustfs": {
       "upstream": "1.1.0"
@@ -1356,7 +1370,7 @@
       "upstream": "v3.21.0"
     },
     "wordcraft": {
-      "upstream": "v0.21.0"
+      "upstream": "v0.22.0"
     },
     "yarr": {
       "upstream": "v2.9"
