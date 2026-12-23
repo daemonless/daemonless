@@ -65,6 +65,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 |-------|-------------|
 | [BirdNET-Go](https://github.com/daemonless/birdnet-go) | Self-hosted realtime soundscape analyzer for birds and wildlife powered by BirdNET, ONNX Runtime, and OpenVINO. |
 | [PerchFrame](https://github.com/daemonless/perchframe) | Living backyard bird picture frame and multi-frame display hub for BirdNET-Go, BirdNET-Pi, BirdWeather, and Frigate, with four curated art packs and a built-in WebUSB Android Kiosk flasher. |
+| [RomM](https://github.com/daemonless/romm) | Self-hosted retro ROM manager and in-browser player with EmulatorJS, Ruffle, js-dos, PICO-8, EasyRPG, and RetroAchievements support. |
 | [go2rtc](https://github.com/daemonless/go2rtc) | Ultimate camera streaming application with support for RTSP, RTMP, HTTP-FLV, WebRTC, MSE, HLS, MP4, MJPEG, HomeKit, and FFmpeg. |
 
 
