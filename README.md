@@ -14,6 +14,13 @@ Native FreeBSD OCI container images for self-hosted applications.
 ## Available Images
 
 
+### Automation & Comms
+
+| Image | Description |
+|-------|-------------|
+| [Eclipse Mosquitto](https://github.com/daemonless/mosquitto) | Open-source Eclipse Mosquitto MQTT broker with WebSockets support for IoT and smart home messaging (Home Assistant, Zigbee2MQTT, Node-RED). |
+
+
 ### Base
 
 | Image | Description |
