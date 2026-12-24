@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-24T14:36:55.725367Z",
+  "last_check": "2026-12-24T23:21:52.460217Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -21,7 +21,7 @@
       "upstream": "v1.0.3"
     },
     "adguardhome-sync": {
-      "upstream": "v0.10.3"
+      "upstream": "v0.10.4"
     },
     "affine": {
       "upstream": "v0.27.4"
@@ -222,7 +222,7 @@
       "upstream": "4.10.3.0"
     },
     "erpnext": {
-      "upstream": "15.129.4"
+      "upstream": "15.129.5"
     },
     "ffmpeg": {
       "pkg": {
@@ -987,7 +987,7 @@
         "aarch64": "5.3.1_3",
         "amd64": "5.3.1_3"
       },
-      "upstream": "release-5.3.1"
+      "upstream": "release-5.3.2"
     },
     "radarr": {
       "pkg": {
@@ -1144,7 +1144,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.71.0"
+      "upstream": "v0.72.0"
     },
     "sonarr": {
       "pkg": {
@@ -1184,7 +1184,7 @@
         "aarch64": "3.4.0",
         "amd64": "3.6.2"
       },
-      "upstream": "v3.6.2"
+      "upstream": "v3.6.3"
     },
     "stump": {
       "upstream": "v0.1.16"
