@@ -1,0 +1,66 @@
+# Base Linux OCI image repos for persistent containers (Linux hosts and FreeBSD
+# hosts with Linuxulator enabled). Versions/tags are queried live from each
+# registry by fjord; do not hardcode point releases here.
+bases:
+  - id: debian
+    name: Debian
+    group: Linux
+    repo: docker.io/library/debian
+    description: Official Debian slim base with apt.
+    default_tag: stable-slim
+    os: [linux]
+    keep_alive: true
+
+  - id: ubuntu
+    name: Ubuntu
+    group: Linux
+    repo: docker.io/library/ubuntu
+    description: Official Ubuntu LTS base with apt.
+    default_tag: latest
+    os: [linux]
+    keep_alive: true
+
+  - id: alpine
+    name: Alpine
+    group: Linux
+    repo: docker.io/library/alpine
+    description: Minimal Alpine Linux base with apk.
+    default_tag: "3"
+    os: [linux]
+    keep_alive: true
+
+  - id: fedora
+    name: Fedora
+    group: Linux
+    repo: quay.io/fedora/fedora
+    description: Official Fedora base with dnf.
+    default_tag: latest
+    os: [linux]
+    keep_alive: true
+
+  - id: almalinux
+    name: AlmaLinux
+    group: Linux
+    repo: docker.io/library/almalinux
+    description: Enterprise Linux (RHEL-compatible) base with dnf.
+    default_tag: latest
+    os: [linux]
+    keep_alive: true
+
+  - id: rockylinux
+    name: Rocky Linux
+    group: Linux
+    repo: docker.io/library/rockylinux
+    description: Enterprise Linux (RHEL-compatible) base with dnf.
+    default_tag: latest
+    os: [linux]
+    keep_alive: true
+
+  - id: archlinux
+    name: Arch Linux
+    group: Linux
+    repo: docker.io/library/archlinux
+    description: Rolling Arch Linux base with pacman.
+    default_tag: latest
+    os: [linux]
+    keep_alive: true
