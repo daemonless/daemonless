@@ -13,6 +13,22 @@ sources:
     # Tooling, bases and this catalog's own repos are not installable apps.
     exclude: "^(base|base-core|base-manifest-test|build-tools|daemonless|daemonless-io|ci-daemonless-io|dbuild|fjord|fjord-catalog|freebsd-ports|mkdocs-zip-bundle-plugin|\\.github)$"
 
+  # Curated FreeBSD base OCI images for persistent jails.
+  - name: bases-freebsd
+    provider: bases
+    os: [freebsd]
+    bases: bases-freebsd.yaml
+    catalog:
+      name: "FreeBSD Bases"
+
+  # Official Linux distribution base images for persistent containers/jails.
+  - name: bases-linux
+    provider: bases
+    os: [linux]
+    bases: bases-linux.yaml
+    catalog:
+      name: "Linux Bases"
+
   # linuxserver.io's images, for Linux hosts. Only the apps that passed
   # fjord's install test (tested-linuxserver.json, beside this file) are
   # published; the rest are listed there with why not.

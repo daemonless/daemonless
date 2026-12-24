@@ -33,6 +33,37 @@
       ]
     },
     {
+      "id": "bases-freebsd",
+      "name": "FreeBSD Bases",
+      "kind": "bases",
+      "description": "Daemonless and official FreeBSD OCI base images for persistent jails.",
+      "maintainer": "https://daemonless.io",
+      "url": "https://catalog.daemonless.io/v1/bases-freebsd",
+      "os": [
+        "freebsd"
+      ],
+      "engines": [
+        "podman",
+        "appjail"
+      ]
+    },
+    {
+      "id": "bases-linux",
+      "name": "Linux Bases",
+      "kind": "bases",
+      "description": "Official Linux distribution base images (Debian, Ubuntu, Alpine, Fedora, Rocky, Alma, Arch).",
+      "maintainer": "https://daemonless.io",
+      "url": "https://catalog.daemonless.io/v1/bases-linux",
+      "os": [
+        "linux"
+      ],
+      "linuxCompat": true,
+      "engines": [
+        "podman",
+        "appjail"
+      ]
+    },
+    {
       "id": "linuxserver",
       "name": "linuxserver",
       "description": "Install-tested LinuxServer.io containers for Linux hosts.",

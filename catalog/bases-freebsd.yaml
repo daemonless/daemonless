@@ -1,0 +1,68 @@
+# Base FreeBSD OCI image repos for persistent jails and containers.
+# Versions/tags are queried live from each registry by fjord; do not hardcode
+# FreeBSD point releases here.
+bases:
+  - id: base-rcd
+    name: base-rcd
+    group: Daemonless
+    repo: ghcr.io/daemonless/base-rcd
+    description: FreeBSD base with rcd(8) service supervision (rcctl) and PUID/PGID support.
+    default_tag: "15"
+    os: [freebsd]
+
+  - id: base-exec
+    name: base-exec
+    group: Daemonless
+    repo: ghcr.io/daemonless/base-exec
+    description: Minimal FreeBSD base for a single foreground process.
+    default_tag: "15"
+    os: [freebsd]
+
+  - id: base
+    name: base (s6)
+    group: Daemonless
+    repo: ghcr.io/daemonless/base
+    description: FreeBSD base with s6-overlay supervision.
+    default_tag: "15"
+    os: [freebsd]
+
+  - id: base-core
+    name: base-core
+    group: Daemonless
+    repo: ghcr.io/daemonless/base-core
+    description: Bare FreeBSD runtime with pkg and Daemonless init helpers.
+    default_tag: "15"
+    os: [freebsd]
+    keep_alive: true
+
+  - id: nginx-base
+    name: nginx-base
+    group: Daemonless
+    repo: ghcr.io/daemonless/nginx-base
+    description: FreeBSD + nginx base ready for web apps or reverse proxying.
+    default_tag: "15"
+    os: [freebsd]
+
+  - id: freebsd-runtime
+    name: freebsd-runtime
+    group: FreeBSD Official
+    repo: ghcr.io/freebsd/freebsd-runtime
+    description: Official FreeBSD userland OCI image with shell and pkg.
+    os: [freebsd]
+    keep_alive: true
+
+  - id: freebsd-notoolchain
+    name: freebsd-notoolchain
+    group: FreeBSD Official
+    repo: ghcr.io/freebsd/freebsd-notoolchain
+    description: Official full FreeBSD userland without compilers.
+    os: [freebsd]
+    keep_alive: true
+
+  - id: freebsd-toolchain
+    name: freebsd-toolchain
+    group: FreeBSD Official
+    repo: ghcr.io/freebsd/freebsd-toolchain
+    description: Official full FreeBSD userland with compilers and build tools.
+    os: [freebsd]
+    keep_alive: true
