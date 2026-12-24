@@ -13,14 +13,21 @@ compares each arch against the same arch, so cross-arch lag no longer
 false-flags an image as outdated.
 """
 
+import argparse
 import datetime
+import errno
+import http.client
 import json
 import os
 import re
+import socket
 import subprocess
 import sys
+import tempfile
+import time
 import urllib.error
 import urllib.request
+from pathlib import Path
 
 try:
     import yaml
@@ -111,8 +118,70 @@ def get_github_token():
         return None
 
 
-def fetch_url(url, accept=None):
-    """Fetch URL content with optional GitHub authentication."""
+DEFAULT_MIN_SERVICES = 50
+DEFAULT_MAX_DROP_PCT = 20.0
+
+
+def _create_ipv4_connection(address, timeout=socket._GLOBAL_DEFAULT_TIMEOUT, source_address=None):
+    """Like socket.create_connection, but restricts resolution to IPv4 (AF_INET)."""
+    host, port = address
+    err = None
+    for res in socket.getaddrinfo(host, port, socket.AF_INET, socket.SOCK_STREAM):
+        af, socktype, proto, canonname, sa = res
+        sock = None
+        try:
+            sock = socket.socket(af, socktype, proto)
+            if timeout is not socket._GLOBAL_DEFAULT_TIMEOUT:
+                sock.settimeout(timeout)
+            if source_address:
+                sock.bind(source_address)
+            sock.connect(sa)
+            return sock
+        except OSError as exc:
+            err = exc
+            if sock is not None:
+                sock.close()
+    if err is not None:
+        raise err
+    raise OSError(f"No IPv4 addresses resolved for {host}:{port}")
+
+
+class _IPv4HTTPConnection(http.client.HTTPConnection):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._create_connection = _create_ipv4_connection
+
+
+class _IPv4HTTPSConnection(http.client.HTTPSConnection):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._create_connection = _create_ipv4_connection
+
+
+class _IPv4HTTPHandler(urllib.request.HTTPHandler):
+    def http_open(self, req):
+        return self.do_open(_IPv4HTTPConnection, req)
+
+
+class _IPv4HTTPSHandler(urllib.request.HTTPSHandler):
+    def https_open(self, req):
+        return self.do_open(
+            _IPv4HTTPSConnection, req, context=self._context
+        )
+
+
+def _build_ipv4_opener():
+    return urllib.request.build_opener(_IPv4HTTPHandler(), _IPv4HTTPSHandler())
+
+
+def _is_addr_not_avail(exc):
+    """Return True if exc or its URLError.reason is EADDRNOTAVAIL (Errno 49)."""
+    reason = getattr(exc, "reason", exc)
+    return getattr(reason, "errno", None) == errno.EADDRNOTAVAIL
+
+
+def fetch_url(url, accept=None, retries=4, required=False, backoff_base=2):
+    """Fetch URL content with retries, IPv4 fallback, and optional GitHub auth."""
     headers = {"User-Agent": "daemonless-versions/1.0"}
 
     if "api.github.com" in url or "raw.githubusercontent.com" in url:
@@ -123,21 +192,62 @@ def fetch_url(url, accept=None):
     if accept:
         headers["Accept"] = accept
 
-    try:
+    use_ipv4 = False
+    last_err = None
+    max_attempts = max(1, retries)
+
+    for attempt in range(1, max_attempts + 1):
         req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=30) as response:
-            return response.read().decode("utf-8")
-    except urllib.error.HTTPError as e:
-        if e.code == 404:
-            return None
-        if e.code == 403:
-            print(f"Rate limited: {url}", file=sys.stderr)
-        else:
+        try:
+            if use_ipv4:
+                opener = _build_ipv4_opener()
+                with opener.open(req, timeout=30) as response:
+                    return response.read().decode("utf-8")
+            with urllib.request.urlopen(req, timeout=30) as response:
+                return response.read().decode("utf-8")
+        except urllib.error.HTTPError as e:
+            last_err = e
+            if e.code == 404:
+                return None
+            if e.code == 403:
+                print(f"Rate limited: {url}", file=sys.stderr)
+                if attempt < min(2, max_attempts):
+                    time.sleep(backoff_base ** attempt)
+                    continue
+                break
+            if e.code == 429 or 500 <= e.code < 600:
+                print(
+                    f"HTTP {e.code} (attempt {attempt}/{max_attempts}): {url}",
+                    file=sys.stderr,
+                )
+                if attempt < max_attempts:
+                    time.sleep(backoff_base ** attempt)
+                    continue
+                break
             print(f"HTTP {e.code}: {url}", file=sys.stderr)
-        return None
-    except Exception as e:
-        print(f"Error fetching {url}: {e}", file=sys.stderr)
-        return None
+            break
+        except (urllib.error.URLError, OSError, TimeoutError, http.client.HTTPException) as e:
+            last_err = e
+            if not use_ipv4:
+                use_ipv4 = True
+                reason = "EADDRNOTAVAIL" if _is_addr_not_avail(e) else "network error"
+                print(
+                    f"Error fetching {url} (attempt {attempt}/{max_attempts}): {e}; retrying over IPv4 ({reason})",
+                    file=sys.stderr,
+                )
+            else:
+                print(
+                    f"Error fetching {url} (attempt {attempt}/{max_attempts}, IPv4): {e}",
+                    file=sys.stderr,
+                )
+            if attempt < max_attempts:
+                time.sleep(backoff_base ** attempt)
+                continue
+            break
+
+    if required:
+        raise RuntimeError(f"Failed to fetch required URL {url}: {last_err}")
+    return None
 
 
 def list_repos():
@@ -148,11 +258,15 @@ def list_repos():
 
     while True:
         url = f"{GITHUB_API}/orgs/{GITHUB_ORG}/repos?per_page={per_page}&page={page}"
-        content = fetch_url(url, accept="application/vnd.github.v3+json")
+        content = fetch_url(
+            url, accept="application/vnd.github.v3+json", required=True
+        )
         if not content:
-            break
+            raise RuntimeError(f"Empty response listing repos from {url}")
 
         data = json.loads(content)
+        if not isinstance(data, list):
+            raise RuntimeError(f"Unexpected repo listing response from {url}")
         if not data:
             break
 
@@ -164,6 +278,9 @@ def list_repos():
         if len(data) < per_page:
             break
         page += 1
+
+    if not repos:
+        raise RuntimeError("GitHub org repo listing returned 0 repos")
 
     return sorted(repos)
 
@@ -380,44 +497,46 @@ def load_pkg_index(repo_type, major, arch=DEFAULT_ARCH):
         print(f"Unknown repo type: {repo_type}", file=sys.stderr)
         return {}
 
-    # Fetch packagesite.pkg and extract using command-line tools
-    # FreeBSD uses zstd-compressed tar archives
+    # Fetch packagesite.pkg and extract using command-line tools.
+    # Use IPv4 (-4) and retries to avoid QEMU SLIRP Errno 49 / mirror blips.
     pkg_url = f"{pkg_repo_url(major, repo_type, arch)}/packagesite.pkg"
     print(f"  Fetching pkg index from {pkg_url}...", file=sys.stderr)
 
     yaml_content = None
+    max_attempts = 3
 
-    # Use fetch + zstd + tar pipeline (most reliable on FreeBSD)
-    try:
-        result = subprocess.run(
-            f'fetch -qo - "{pkg_url}" | zstd -d | tar -xOf - packagesite.yaml',
-            shell=True,
-            capture_output=True,
-            text=True,
-            timeout=300,
-        )
-        if result.returncode == 0 and result.stdout:
-            yaml_content = result.stdout
-    except Exception as e:
-        print(f"  Error with zstd extraction: {e}", file=sys.stderr)
-
-    # Fallback: try xz
-    if not yaml_content:
-        try:
-            result = subprocess.run(
-                f'fetch -qo - "{pkg_url}" | xz -d | tar -xOf - packagesite.yaml',
-                shell=True,
-                capture_output=True,
-                text=True,
-                timeout=300,
+    for attempt in range(1, max_attempts + 1):
+        for decomp in ("zstd -d", "xz -d"):
+            try:
+                result = subprocess.run(
+                    f'fetch -4 -qo - "{pkg_url}" | {decomp} | tar -xOf - packagesite.yaml',
+                    shell=True,
+                    capture_output=True,
+                    text=True,
+                    timeout=300,
+                )
+                if result.returncode == 0 and result.stdout:
+                    yaml_content = result.stdout
+                    break
+            except Exception as e:
+                print(
+                    f"  Error with {decomp} extraction (attempt {attempt}/{max_attempts}): {e}",
+                    file=sys.stderr,
+                )
+        if yaml_content:
+            break
+        if attempt < max_attempts:
+            print(
+                f"  Retrying pkg index {pkg_url} (attempt {attempt + 1}/{max_attempts})...",
+                file=sys.stderr,
             )
-            if result.returncode == 0 and result.stdout:
-                yaml_content = result.stdout
-        except Exception:
-            pass
+            time.sleep(2 ** attempt)
 
     if not yaml_content:
-        print(f"  Could not extract packagesite.yaml from {repo_type}", file=sys.stderr)
+        msg = f"Could not extract packagesite.yaml from FreeBSD:{major}:{arch} {repo_type} ({pkg_url})"
+        if arch == DEFAULT_ARCH:
+            raise RuntimeError(msg)
+        print(f"  WARNING: {msg}", file=sys.stderr)
         _pkg_index_cache[cache_key] = {}
         return {}
 
@@ -435,6 +554,14 @@ def load_pkg_index(repo_type, major, arch=DEFAULT_ARCH):
                 index[name] = version
         except json.JSONDecodeError:
             continue
+
+    if not index:
+        msg = f"Loaded 0 packages from FreeBSD:{major}:{arch} {repo_type} ({pkg_url})"
+        if arch == DEFAULT_ARCH:
+            raise RuntimeError(msg)
+        print(f"  WARNING: {msg}", file=sys.stderr)
+        _pkg_index_cache[cache_key] = {}
+        return {}
 
     print(
         f"  Loaded {len(index)} packages from FreeBSD:{major}:{arch} {repo_type}",
@@ -700,16 +827,129 @@ def process_service(repo):
     return result
 
 
-def main():
-    print("Fetching repo list from GitHub...", file=sys.stderr)
-    repos = list_repos()
-    print(f"Found {len(repos)} repos", file=sys.stderr)
+def validate_services(services, previous_path=None, min_services=DEFAULT_MIN_SERVICES,
+                      max_drop_pct=DEFAULT_MAX_DROP_PCT, allow_shrink=False):
+    """Validate generated service map before writing output.
 
-    services = {}
-    for repo in repos:
-        result = process_service(repo)
-        if result:
-            services[repo] = result
+    Raises RuntimeError if services is empty, below min_services, or shrinks
+    by more than max_drop_pct relative to a healthy previous_path file (unless
+    allow_shrink is True).
+    """
+    count = len(services)
+    if count == 0:
+        raise RuntimeError("Refusing to write daemonless-versions.json with 0 services")
+
+    if count < min_services:
+        raise RuntimeError(
+            f"Refusing to write daemonless-versions.json with {count} services "
+            f"(minimum required: {min_services})"
+        )
+
+    if previous_path and not allow_shrink:
+        prev = Path(previous_path)
+        if prev.is_file():
+            try:
+                prev_data = json.loads(prev.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError) as e:
+                print(
+                    f"WARNING: Could not read previous file {previous_path}: {e}",
+                    file=sys.stderr,
+                )
+                return
+            prev_services = prev_data.get("services") if isinstance(prev_data, dict) else None
+            if isinstance(prev_services, dict):
+                prev_count = len(prev_services)
+                if prev_count >= min_services:
+                    min_allowed = prev_count * (1.0 - max_drop_pct / 100.0)
+                    if count < min_allowed:
+                        raise RuntimeError(
+                            f"Refusing to shrink daemonless-versions.json from "
+                            f"{prev_count} to {count} services "
+                            f"(>{max_drop_pct:.1f}% drop; pass --allow-shrink to override)"
+                        )
+
+
+def write_json_atomic(path, payload):
+    """Atomically write JSON payload to path via a temp file in the same dir."""
+    out_path = Path(path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w",
+            encoding="utf-8",
+            dir=out_path.parent,
+            prefix=".daemonless-versions-",
+            suffix=".tmp",
+            delete=False,
+        ) as tmp:
+            tmp_path = Path(tmp.name)
+            tmp.write(payload)
+            tmp.write("\n")
+            tmp.flush()
+            os.fsync(tmp.fileno())
+        os.chmod(tmp_path, 0o644)
+        os.replace(tmp_path, out_path)
+    except Exception:
+        if tmp_path is not None and tmp_path.exists():
+            tmp_path.unlink(missing_ok=True)
+        raise
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(
+        description="Generate daemonless-versions.json with safety guards."
+    )
+    parser.add_argument(
+        "--output",
+        default=None,
+        help="Write JSON atomically to PATH instead of stdout.",
+    )
+    parser.add_argument(
+        "--previous",
+        default=None,
+        help="Path to previous daemonless-versions.json for shrink checking.",
+    )
+    parser.add_argument(
+        "--min-services",
+        type=int,
+        default=DEFAULT_MIN_SERVICES,
+        help=f"Minimum number of services required (default: {DEFAULT_MIN_SERVICES}).",
+    )
+    parser.add_argument(
+        "--max-drop-pct",
+        type=float,
+        default=DEFAULT_MAX_DROP_PCT,
+        help=f"Maximum allowed drop %% vs --previous (default: {DEFAULT_MAX_DROP_PCT}).",
+    )
+    parser.add_argument(
+        "--allow-shrink",
+        action="store_true",
+        help="Allow >max-drop-pct shrink vs --previous (still refuses 0 services).",
+    )
+    args = parser.parse_args(argv)
+
+    try:
+        print("Fetching repo list from GitHub...", file=sys.stderr)
+        repos = list_repos()
+        print(f"Found {len(repos)} repos", file=sys.stderr)
+
+        services = {}
+        for repo in repos:
+            result = process_service(repo)
+            if result:
+                services[repo] = result
+
+        validate_services(
+            services,
+            previous_path=args.previous,
+            min_services=args.min_services,
+            max_drop_pct=args.max_drop_pct,
+            allow_shrink=args.allow_shrink,
+        )
+    except Exception as e:
+        print(f"ERROR: {e}", file=sys.stderr)
+        sys.exit(1)
 
     output = {
         # schema 2: pkg/pkg-latest versions are per-arch objects ({arch: version});
@@ -723,7 +963,15 @@ def main():
         "services": services,
     }
 
-    print(json.dumps(output, indent=2, sort_keys=True))
+    payload = json.dumps(output, indent=2, sort_keys=True)
+    if args.output:
+        write_json_atomic(args.output, payload)
+        print(
+            f"Wrote {len(services)} services to {args.output}",
+            file=sys.stderr,
+        )
+    else:
+        print(payload)
 
 
 if __name__ == "__main__":

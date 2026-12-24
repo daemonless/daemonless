@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: '50 */6 * * *'  # Every 6 hours, 10 min before deploy
   workflow_dispatch:
+    inputs:
+      allow_shrink:
+        description: 'Allow >20% service count drop vs previous daemonless-versions.json'
+        type: boolean
+        default: false
 
 jobs:
   check-updates:
@@ -26,16 +31,24 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
+      - name: Record previous service count
+        id: prev
+        run: |
+          COUNT=$(jq '.services | length // 0' daemonless-versions.json 2>/dev/null || echo 0)
+          echo "Previous service count: $COUNT"
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+
       - name: Check versions in FreeBSD VM
         uses: vmactions/freebsd-vm@v1.6.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ALLOW_SHRINK: ${{ inputs.allow_shrink || false }}
         with:
           release: "15.1"
           usesh: true
           vnc-password: ${{ secrets.VNC_PASSWORD }}
           copyback: true
-          envs: 'GITHUB_TOKEN'
+          envs: 'GITHUB_TOKEN ALLOW_SHRINK'
           prepare: |
             # Configure both quarterly and latest repos for version checking
             # Use https:// instead of pkg+http:// to avoid SRV lookup issues
@@ -50,8 +63,42 @@ jobs:
             pkg upgrade -y -r FreeBSD-latest pkg
             pkg install -y -r FreeBSD-latest python3 devel/py-pyyaml jq
           run: |
-            python3 scripts/generate_versions.py > daemonless-versions.json
-            cat daemonless-versions.json
+            set -eu
+            EXTRA_ARGS=""
+            if [ "${ALLOW_SHRINK:-false}" = "true" ]; then
+              EXTRA_ARGS="--allow-shrink"
+            fi
+            python3 scripts/generate_versions.py \
+              --previous daemonless-versions.json \
+              --output daemonless-versions.new.json \
+              ${EXTRA_ARGS}
+
+      - name: Validate generated daemonless-versions.json
+        env:
+          PREV_COUNT: ${{ steps.prev.outputs.count }}
+          ALLOW_SHRINK: ${{ inputs.allow_shrink || false }}
+        run: |
+          set -eu
+          if [ ! -s daemonless-versions.new.json ]; then
+            echo "ERROR: daemonless-versions.new.json is missing or empty" >&2
+            exit 1
+          fi
+          jq -e '.services | type == "object"' daemonless-versions.new.json > /dev/null
+          NEW_COUNT=$(jq '.services | length' daemonless-versions.new.json)
+          echo "Generated service count: $NEW_COUNT (previous: $PREV_COUNT)"
+          if [ "$NEW_COUNT" -lt 50 ]; then
+            echo "ERROR: refusing to publish only $NEW_COUNT services (< 50)" >&2
+            rm -f daemonless-versions.new.json
+            exit 1
+          fi
+          if [ "$PREV_COUNT" -ge 50 ] && [ "$ALLOW_SHRINK" != "true" ]; then
+            if [ $((NEW_COUNT * 100)) -lt $((PREV_COUNT * 80)) ]; then
+              echo "ERROR: refusing >20% shrink from $PREV_COUNT to $NEW_COUNT services" >&2
+              rm -f daemonless-versions.new.json
+              exit 1
+            fi
+          fi
+          mv daemonless-versions.new.json daemonless-versions.json
 
       - name: Upload artifact
         uses: actions/upload-artifact@v7
