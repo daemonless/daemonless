@@ -12,6 +12,7 @@ on:
   push:
     branches: [main]
     paths:
+      - ".github/workflows/catalog-bases.yaml"
       - "catalog/sources.yaml"
       - "catalog/bases-*.yaml"
       - "catalog/static/**"
@@ -27,15 +28,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  bases-freebsd:
+  catalog:
     uses: daemonless/fjord-catalog/.github/workflows/build.yml@main
     with:
       sources: catalog/sources.yaml
-      source: bases-freebsd
-
-  bases-linux:
-    needs: bases-freebsd
-    uses: daemonless/fjord-catalog/.github/workflows/build.yml@main
-    with:
-      sources: catalog/sources.yaml
-      source: bases-linux
+      source: bases-freebsd,bases-linux

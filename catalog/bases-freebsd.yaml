@@ -1,6 +1,6 @@
 # Base FreeBSD OCI image repos for persistent jails and containers.
-# Versions/tags are queried live from each registry by fjord; do not hardcode
-# FreeBSD point releases here.
+# Versions/tags are resolved at catalog build time by fjord-catalog; do not
+# hardcode FreeBSD point releases here.
 bases:
   - id: base-rcd
     name: base-rcd
@@ -15,14 +15,6 @@ bases:
     group: Daemonless
     repo: ghcr.io/daemonless/base-exec
     description: Minimal FreeBSD base for a single foreground process.
-    default_tag: "15"
-    os: [freebsd]
-
-  - id: base
-    name: base (s6)
-    group: Daemonless
-    repo: ghcr.io/daemonless/base
-    description: FreeBSD base with s6-overlay supervision.
     default_tag: "15"
     os: [freebsd]
 
