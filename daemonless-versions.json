@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-25T07:11:39.004027Z",
+  "last_check": "2026-12-25T19:09:48.531492Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -102,7 +102,7 @@
       }
     },
     "bulwark-webmail": {
-      "upstream": "1.25.1"
+      "upstream": "1.25.2"
     },
     "cadcraft": {
       "upstream": "v0.22.1"
@@ -301,7 +301,7 @@
         "aarch64": "0.8.8_2",
         "amd64": "0.8.8_2"
       },
-      "upstream": "v0.8.8"
+      "upstream": "v0.8.9"
     },
     "go2rtc": {
       "upstream": "v1.11.0"
@@ -1143,7 +1143,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.72.0"
+      "upstream": "v0.72.1"
     },
     "sonarr": {
       "pkg": {
