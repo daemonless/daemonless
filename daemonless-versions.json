@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-26T13:53:48.261685Z",
+  "last_check": "2026-12-26T22:33:47.408465Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -24,7 +24,7 @@
       "upstream": "v0.10.4"
     },
     "affine": {
-      "upstream": "v0.27.4"
+      "upstream": "v0.27.5"
     },
     "agendav": {
       "upstream": "4.0.0"
@@ -71,7 +71,7 @@
     "bazarr": {
       "pkg": {
         "aarch64": "1.6.2",
-        "amd64": "1.6.2"
+        "amd64": "1.6.3"
       },
       "pkg-latest": {
         "aarch64": "1.6.2",
@@ -786,7 +786,7 @@
     "openbao": {
       "pkg": {
         "aarch64": "2.6.2_5",
-        "amd64": "2.6.2_5"
+        "amd64": "2.7.4"
       },
       "pkg-latest": {
         "aarch64": "2.6.2_5",
@@ -1140,7 +1140,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.73.0"
+      "upstream": "v0.74.0"
     },
     "sonarr": {
       "pkg": {
