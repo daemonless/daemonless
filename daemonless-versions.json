@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-26T06:52:16.161390Z",
+  "last_check": "2026-12-26T13:53:48.261685Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -75,7 +75,7 @@
       },
       "pkg-latest": {
         "aarch64": "1.6.2",
-        "amd64": "1.6.2"
+        "amd64": "1.6.3"
       },
       "upstream": "v1.6.3"
     },
@@ -144,7 +144,7 @@
       },
       "pkg-latest": {
         "aarch64": "26.8.21.10",
-        "amd64": "26.8.21.10"
+        "amd64": "26.8.22.13"
       }
     },
     "cloudflared": {
@@ -202,7 +202,7 @@
       }
     },
     "deckcraft": {
-      "upstream": "v0.20.0"
+      "upstream": "v0.21.0"
     },
     "designcraft": {
       "upstream": "v0.23.0"
@@ -232,7 +232,7 @@
       },
       "pkg-latest": {
         "aarch64": "9.0.2_5,1",
-        "amd64": "9.0.2_5,1"
+        "amd64": "9.1,1"
       }
     },
     "figcraft": {
@@ -790,7 +790,7 @@
       },
       "pkg-latest": {
         "aarch64": "2.6.2_5",
-        "amd64": "2.6.2_5"
+        "amd64": "2.7.4"
       },
       "upstream": "v2.7.4"
     },
@@ -1178,7 +1178,7 @@
       },
       "pkg-latest": {
         "aarch64": "3.6.1",
-        "amd64": "3.6.2"
+        "amd64": "3.6.3"
       },
       "upstream": "v3.6.3"
     },
@@ -1303,7 +1303,7 @@
       },
       "pkg-latest": {
         "aarch64": "1.37.5_1",
-        "amd64": "1.37.5_1"
+        "amd64": "1.38.0"
       },
       "upstream": "1.38.0"
     },
@@ -1362,7 +1362,7 @@
     "woodpecker": {
       "pkg-latest": {
         "aarch64": "3.20.1_1",
-        "amd64": "3.21.0"
+        "amd64": "3.21.0_1"
       },
       "upstream": "v3.21.0"
     },
