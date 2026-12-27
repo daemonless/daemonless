@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-27T06:46:14.013296Z",
+  "last_check": "2026-12-27T14:07:49.782042Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -94,7 +94,7 @@
     "blocky": {
       "pkg": {
         "aarch64": "0.38.0",
-        "amd64": "0.38.0"
+        "amd64": "0.39.0"
       },
       "pkg-latest": {
         "aarch64": "0.38.0",
@@ -102,7 +102,7 @@
       }
     },
     "bulwark-webmail": {
-      "upstream": "1.26.0"
+      "upstream": "1.26.1"
     },
     "cadcraft": {
       "upstream": "v0.22.1"
@@ -1267,7 +1267,7 @@
       "upstream": "4.1.5"
     },
     "trek": {
-      "upstream": "5.3.0"
+      "upstream": "5.3.1"
     },
     "tuwunel": {
       "pkg-latest": {
@@ -1351,13 +1351,13 @@
       }
     },
     "weavestream-api": {
-      "upstream": "v1.19.1"
+      "upstream": "v1.20.0"
     },
     "weavestream-web": {
-      "upstream": "v1.19.1"
+      "upstream": "v1.20.0"
     },
     "weavestream-worker": {
-      "upstream": "v1.19.1"
+      "upstream": "v1.20.0"
     },
     "woodpecker": {
       "pkg-latest": {
