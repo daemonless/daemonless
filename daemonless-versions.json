@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-27T14:07:49.782042Z",
+  "last_check": "2026-12-27T22:45:25.430165Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -422,7 +422,7 @@
       "upstream": "0.29.9"
     },
     "heimdall": {
-      "upstream": "v2.8.8"
+      "upstream": "v2.8.9"
     },
     "home-assistant": {
       "upstream": "2026.12.3"
@@ -446,7 +446,7 @@
         "aarch64": "0.168.0_4,1",
         "amd64": "0.168.0_4,1"
       },
-      "upstream": "v0.173.1"
+      "upstream": "v0.173.2"
     },
     "immich-cli": {
       "upstream": "4.0.1"
@@ -865,7 +865,7 @@
         "aarch64": "3.1.0",
         "amd64": "3.1.0"
       },
-      "upstream": "v3.4.0"
+      "upstream": "v3.5.0"
     },
     "postgres": {
       "default": "18",
@@ -1140,7 +1140,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.74.0"
+      "upstream": "v0.75.0"
     },
     "sonarr": {
       "pkg": {
@@ -1351,13 +1351,13 @@
       }
     },
     "weavestream-api": {
-      "upstream": "v1.20.0"
+      "upstream": "v1.21.0"
     },
     "weavestream-web": {
-      "upstream": "v1.20.0"
+      "upstream": "v1.21.0"
     },
     "weavestream-worker": {
-      "upstream": "v1.20.0"
+      "upstream": "v1.21.0"
     },
     "woodpecker": {
       "pkg-latest": {
