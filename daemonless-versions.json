@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-26T22:33:47.408465Z",
+  "last_check": "2026-12-27T06:46:14.013296Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -98,11 +98,11 @@
       },
       "pkg-latest": {
         "aarch64": "0.38.0",
-        "amd64": "0.38.0"
+        "amd64": "0.39.0"
       }
     },
     "bulwark-webmail": {
-      "upstream": "1.25.2"
+      "upstream": "1.26.0"
     },
     "cadcraft": {
       "upstream": "v0.22.1"
@@ -1198,7 +1198,7 @@
       },
       "pkg-latest": {
         "aarch64": "2.2.0_1",
-        "amd64": "2.2.0_1"
+        "amd64": "2.2.0_2"
       },
       "upstream": "v2.2.0"
     },
