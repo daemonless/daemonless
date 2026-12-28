@@ -10,8 +10,8 @@ sources:
     provider: daemonless-github
     org: daemonless
     os: [freebsd]
-    # Tooling, bases and this catalog's own repos are not installable apps.
-    exclude: "^(base|base-core|base-manifest-test|build-tools|daemonless|daemonless-io|ci-daemonless-io|dbuild|fjord|fjord-catalog|freebsd-ports|mkdocs-zip-bundle-plugin|\\.github)$"
+    # Tooling, bases, archived repos, and non-app repos are not installable apps.
+    exclude: "^(arr-base|arr-base-exec|base|base-core|base-exec|base-manifest-test|base-rcd|booklore|build-tools|ci-daemonless-io|cit|cni-epair|daemonless|daemonless-io|dbuild|dsu|fjord|fjord-catalog|fjord-daemonless-io|freebsd-ports|mkdocs-zip-bundle-plugin|nginx-base|overseerr|pkg-slim|porting-toolkit|reverse-proxy-src|workflows|zen-daemonless-io|\\.github)$"
 
   # Curated FreeBSD base OCI images for persistent jails.
   - name: bases-freebsd
