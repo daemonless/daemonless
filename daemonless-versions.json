@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-28T18:20:24.683090Z",
+  "last_check": "2026-12-28T23:08:11.689545Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -102,7 +102,7 @@
       }
     },
     "bulwark-webmail": {
-      "upstream": "1.26.1"
+      "upstream": "1.26.2"
     },
     "cadcraft": {
       "upstream": "v0.22.1"
@@ -428,7 +428,7 @@
       "upstream": "v2.8.9"
     },
     "home-assistant": {
-      "upstream": "2026.12.3"
+      "upstream": "2026.12.4"
     },
     "homepage": {
       "pkg": {
