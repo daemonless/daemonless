@@ -22,7 +22,7 @@ bases:
     name: base-core
     group: Daemonless
     repo: ghcr.io/daemonless/base-core
-    description: Bare FreeBSD runtime with pkg and Daemonless init helpers.
+    description: Minimal FreeBSD base with pkg and no service supervision (runs as root).
     default_tag: "15"
     os: [freebsd]
     keep_alive: true
