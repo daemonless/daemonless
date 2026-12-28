@@ -41,6 +41,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 | Image | Description |
 |-------|-------------|
 | [ClickHouse](https://github.com/daemonless/clickhouse) | ClickHouse is an open-source column-oriented database management system that allows generating analytical data reports in real time. |
+| [CloudNativePG](https://github.com/daemonless/cloudnative-pg) | CloudNativePG Kubernetes operator for managing highly available PostgreSQL clusters natively on FreeBSD Kubernetes. |
 | [CouchDB](https://github.com/daemonless/couchdb) | Seamless multi-primary syncing JSON document database with an HTTP API, MapReduce views, and Couch Replication Protocol support. |
 | [Immich PostgreSQL](https://github.com/daemonless/immich-postgres) | PostgreSQL with pgvector and vectorchord extensions required by Immich for vector similarity search. Defaults to PostgreSQL 14 (:latest), PostgreSQL 18 (:18) and PostgreSQL 19 (:19) available. |
 | [MariaDB](https://github.com/daemonless/mariadb) | Drop-in replacement for MySQL built by the original authors — extends core MySQL functionality with alternate storage engines, server optimizations, and patches. |
@@ -55,6 +56,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 
 | Image | Description |
 |-------|-------------|
+| [Sylve](https://github.com/daemonless/sylve) | Modern, open-source management platform for FreeBSD managing Virtual Machines (Bhyve), Jails, and ZFS storage. |
 | [Woodpecker CI](https://github.com/daemonless/woodpecker) | Lightweight CI/CD pipeline server with a built-in agent, integrating with Forgejo, Gitea, GitHub, and GitLab for automated builds and deployments. |
 | [code-server](https://github.com/daemonless/code-server) | VS Code in the browser — run a full development environment on your FreeBSD server and access it from anywhere. |
 
@@ -151,7 +153,6 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [Nginx + PHP-FPM](https://github.com/daemonless/nginx-php-fpm) | Nginx with PHP-FPM, composer and the PHP extensions from ports, for running your own PHP sites. |
 | [OpenSSH Server](https://github.com/daemonless/openssh-server) | SSH and SFTP into a container: one user, key or password login, optional sudo. |
 | [Pocket ID](https://github.com/daemonless/pocket-id) | Simple OpenID Connect and OAuth 2.0 provider that lets users sign in to your applications with passkeys. |
-| [Sylve](https://github.com/daemonless/sylve) | Modern, open-source management platform for FreeBSD managing Virtual Machines (Bhyve), Jails, and ZFS storage. |
 | [Tailscale](https://github.com/daemonless/tailscale) | Zero-config mesh VPN built on WireGuard — securely connect your devices without port forwarding or firewall changes. |
 | [Traefik](https://github.com/daemonless/traefik) | Modern HTTP reverse proxy and load balancer on FreeBSD. |
 | [Tuwunel](https://github.com/daemonless/tuwunel) | High-performance Matrix homeserver written in Rust with embedded RocksDB storage, built from upstream source for FreeBSD. |
