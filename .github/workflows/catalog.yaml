@@ -33,3 +33,4 @@ jobs:
     with:
       sources: catalog/sources.yaml
       source: daemonless
+      sign: true
