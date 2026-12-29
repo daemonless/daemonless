@@ -33,3 +33,4 @@ jobs:
     with:
       sources: catalog/sources.yaml
       source: bases-freebsd,bases-linux
+      sign: true

@@ -31,3 +31,4 @@ jobs:
     with:
       sources: catalog/sources.yaml
       source: linuxserver
+      sign: true
