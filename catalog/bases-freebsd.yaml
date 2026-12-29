@@ -9,6 +9,9 @@ bases:
     description: FreeBSD base with rcd(8) service supervision (rcctl) and PUID/PGID support.
     default_tag: "15"
     os: [freebsd]
+    architectures: [amd64, arm64]
+    init: rcd
+    shell: /bin/sh
 
   - id: base-exec
     name: base-exec
@@ -17,6 +20,9 @@ bases:
     description: Minimal FreeBSD base for a single foreground process.
     default_tag: "15"
     os: [freebsd]
+    architectures: [amd64, arm64]
+    init: exec
+    shell: /bin/sh
 
   - id: base-core
     name: base-core
@@ -25,6 +31,9 @@ bases:
     description: Minimal FreeBSD base with pkg and no service supervision (runs as root).
     default_tag: "15"
     os: [freebsd]
+    architectures: [amd64, arm64]
+    init: none
+    shell: /bin/sh
     keep_alive: true
 
   - id: nginx-base
@@ -34,6 +43,9 @@ bases:
     description: FreeBSD + nginx base ready for web apps or reverse proxying.
     default_tag: "15"
     os: [freebsd]
+    architectures: [amd64, arm64]
+    init: rcd
+    shell: /bin/sh
 
   - id: freebsd-runtime
     name: freebsd-runtime
@@ -41,6 +53,9 @@ bases:
     repo: ghcr.io/freebsd/freebsd-runtime
     description: Official FreeBSD userland OCI image with shell and pkg.
     os: [freebsd]
+    architectures: [amd64, arm64]
+    init: none
+    shell: /bin/sh
     keep_alive: true
 
   - id: freebsd-notoolchain
@@ -49,6 +64,9 @@ bases:
     repo: ghcr.io/freebsd/freebsd-notoolchain
     description: Official full FreeBSD userland without compilers.
     os: [freebsd]
+    architectures: [amd64, arm64]
+    init: none
+    shell: /bin/sh
     keep_alive: true
 
   - id: freebsd-toolchain
@@ -57,4 +75,7 @@ bases:
     repo: ghcr.io/freebsd/freebsd-toolchain
     description: Official full FreeBSD userland with compilers and build tools.
     os: [freebsd]
+    architectures: [amd64, arm64]
+    init: none
+    shell: /bin/sh
     keep_alive: true
