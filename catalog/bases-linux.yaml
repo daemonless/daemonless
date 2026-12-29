@@ -1,6 +1,6 @@
 # Base Linux OCI image repos for persistent containers (Linux hosts and FreeBSD
-# hosts with Linuxulator enabled). Versions/tags are queried live from each
-# registry by fjord; do not hardcode point releases here.
+# hosts with Linuxulator enabled). Versions/tags are resolved at catalog build
+# time by fjord-catalog; do not hardcode point releases here.
 bases:
   - id: debian
     name: Debian
@@ -9,6 +9,9 @@ bases:
     description: Official Debian slim base with apt.
     default_tag: stable-slim
     os: [linux]
+    architectures: [amd64, arm64]
+    init: none
+    shell: /bin/bash
     keep_alive: true
 
   - id: ubuntu
@@ -18,6 +21,9 @@ bases:
     description: Official Ubuntu LTS base with apt.
     default_tag: latest
     os: [linux]
+    architectures: [amd64, arm64]
+    init: none
+    shell: /bin/bash
     keep_alive: true
 
   - id: alpine
@@ -27,6 +33,9 @@ bases:
     description: Minimal Alpine Linux base with apk.
     default_tag: "3"
     os: [linux]
+    architectures: [amd64, arm64]
+    init: none
+    shell: /bin/sh
     keep_alive: true
 
   - id: fedora
@@ -36,6 +45,9 @@ bases:
     description: Official Fedora base with dnf.
     default_tag: latest
     os: [linux]
+    architectures: [amd64, arm64]
+    init: none
+    shell: /bin/bash
     keep_alive: true
 
   - id: almalinux
@@ -45,6 +57,9 @@ bases:
     description: Enterprise Linux (RHEL-compatible) base with dnf.
     default_tag: latest
     os: [linux]
+    architectures: [amd64, arm64]
+    init: none
+    shell: /bin/bash
     keep_alive: true
 
   - id: rockylinux
@@ -54,6 +69,9 @@ bases:
     description: Enterprise Linux (RHEL-compatible) base with dnf.
     default_tag: latest
     os: [linux]
+    architectures: [amd64, arm64]
+    init: none
+    shell: /bin/bash
     keep_alive: true
 
   - id: archlinux
@@ -63,4 +81,7 @@ bases:
     description: Rolling Arch Linux base with pacman.
     default_tag: latest
     os: [linux]
+    architectures: [amd64]
+    init: none
+    shell: /bin/bash
     keep_alive: true
