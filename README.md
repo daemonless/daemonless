@@ -1,15 +1,16 @@
 # Daemonless
 
-Native FreeBSD OCI container images for self-hosted applications.
+Native FreeBSD OCI container images, multi-service stacks, and network appliances.
 
-**No Linux VM required.** Run your containers directly on FreeBSD using Podman + ocijail.
+**No Linux VM required.** Run containers directly on FreeBSD using [fjord](https://fjord.daemonless.io), Podman (`ocijail`), AppJail, or any OCI-compliant runtime.
 
 ## Features
 
-- **One Process per Container** - The app is the container's process, so your runtime restarts, stops and logs it; multi-service appliances use `rcd`
+- **One Process per Container** - Direct process execution via `base-exec` so your runtime manages restarts, stops, and logs, with `base-rcd` (`rcd`) for multi-service appliances
+- **Multi-Runtime** - Works across [fjord](https://fjord.daemonless.io), Podman + `ocijail`, and AppJail
 - **PUID/PGID Support** - Seamless permission mapping for ZFS datasets and bind mounts
-- **Multiple Tags** - Choose between upstream binaries (`:latest`), quarterly packages (`:pkg`), or rolling packages (`:pkg-latest`)
-- **Automated CI/CD** - Every image built and tested automatically
+- **Multiple Tags & Architectures** - Choose between upstream releases (`:latest`), quarterly FreeBSD packages (`:pkg`), or rolling packages (`:pkg-latest`), with `amd64` and `aarch64` support
+- **Automated CI/CD & SBOMs** - Every image is built, integration-tested on FreeBSD, signed, and published with SBOMs
 
 ## Available Images
 
@@ -111,13 +112,6 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [OpenBao](https://github.com/daemonless/openbao) | Open-source secrets management, encryption, PKI, and key management server (Linux Foundation MPL-2.0 fork of HashiCorp Vault). |
 
 
-### 
-
-| Image | Description |
-|-------|-------------|
-| [Immich-Cli](https://github.com/daemonless/immich-cli) |  |
-
-
 ### Development
 
 | Image | Description |
@@ -165,11 +159,9 @@ Native FreeBSD OCI container images for self-hosted applications.
 | Image | Description |
 |-------|-------------|
 | [Bazarr](https://github.com/daemonless/bazarr) | Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you. |
-| [BookLore](https://github.com/daemonless/booklore) | Self-hosted digital library with smart shelves, metadata, OPDS support, and built-in reader. |
 | [Dispatcharr](https://github.com/daemonless/dispatcharr) | Dispatcharr — stream dispatching and channel management. |
 | [Grimmory](https://github.com/daemonless/grimmory) | Self-hosted digital library — successor to BookLore, with smart shelves, metadata, Kobo/KOReader sync, OPDS support, and a built-in reader. |
 | [Lidarr](https://github.com/daemonless/lidarr) | Music collection manager for Usenet and BitTorrent users — monitors RSS feeds, grabs, sorts, and renames tracks from your favorite artists. |
-| [Overseerr](https://github.com/daemonless/overseerr) | Media request management for Plex ecosystems. |
 | [Prowlarr](https://github.com/daemonless/prowlarr) | Indexer manager and proxy for Sonarr, Radarr, and other *arr applications — centralizes indexer configuration across your media stack. |
 | [Radarr](https://github.com/daemonless/radarr) | Automated movie collection manager that monitors, grabs, and manages your movie library via Usenet and BitTorrent. |
 | [ReadMeABook](https://github.com/daemonless/readmeabook) | Audiobook request and management platform with AI recommendations. |
@@ -268,6 +260,13 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [Yarr](https://github.com/daemonless/yarr) | Yet another RSS reader: lightweight, single-binary self-hosted web-based feed aggregator. |
 
 
+### Uncategorized
+
+| Image | Description |
+|-------|-------------|
+| [Immich-Cli](https://github.com/daemonless/immich-cli) |  |
+
+
 ### Utilities
 
 | Image | Description |
@@ -280,7 +279,7 @@ Native FreeBSD OCI container images for self-hosted applications.
 | [Heimdall](https://github.com/daemonless/heimdall) | An Application dashboard and launcher — organize all your web apps and services in one place. |
 | [Home Assistant](https://github.com/daemonless/home-assistant) | Open source home automation that puts local control and privacy first. |
 | [Homepage](https://github.com/daemonless/homepage) | Modern, fully static, fast, secure and highly customizable application dashboard with integrations for over 100 services. |
-| [Jellyfin FFmpeg](https://github.com/daemonless/jellyfin-ffmpeg) | FFmpeg with the Jellyfin patch set for HDR tone mapping (the SIMD-optimized<br>tonemapx / libplacebo filters) on FreeBSD. `latest` / `8` is the 8.x line<br>(`jellyfin-ffmpeg8`); `7` is the 7.x line (`jellyfin-ffmpeg7`). In every tag<br>`ffmpeg` / `ffprobe` point at that line's binaries. Standalone CLI image, not a service. |
+| [Jellyfin FFmpeg](https://github.com/daemonless/jellyfin-ffmpeg) | FFmpeg with the Jellyfin patch set for HDR tone mapping (the SIMD-optimized tonemapx / libplacebo filters) on FreeBSD. `latest` / `8` is the 8.x line (`jellyfin-ffmpeg8`); `7` is the 7.x line (`jellyfin-ffmpeg7`). In every tag `ffmpeg` / `ffprobe` point at that line's binaries. Standalone CLI image, not a service. |
 | [LanguageTool](https://github.com/daemonless/languagetool) | LanguageTool is an open-source proofreading tool for English, French, German, Spanish, Portuguese, Dutch, and many other languages. It detects grammar, style, and spelling errors that a simple spell checker cannot find, such as subject-verb agreement problems, incorrect articles, and commonly confused words. |
 | [Mealie](https://github.com/daemonless/mealie) | Intuitive self-hosted recipe management app designed to be the best recipe management experience on the web. |
 | [NetBox](https://github.com/daemonless/netbox) | Network source of truth (IPAM/DCIM), built from the upstream NetBox release. |
@@ -309,11 +308,23 @@ Native FreeBSD OCI container images for self-hosted applications.
 
 ## Quick Links
 
-- [Quick Start Guide](https://daemonless.io/guides/quick-start/)
-- [Available Images](https://daemonless.io/images/)
 - [Documentation](https://daemonless.io)
+- [Quick Start Guide](https://daemonless.io/guides/quick-start/)
+- [Image Catalog](https://daemonless.io/images/)
+- [Build & Version Status](https://daemonless.io/status/)
+- [fjord Web UI](https://fjord.daemonless.io)
+- [Contributing Guide](CONTRIBUTING.md)
+- [Discord Community](https://discord.gg/Kb9tkhecZT)
 
 ## Getting Started
+
+With [fjord](https://fjord.daemonless.io):
+
+```sh
+fjord install radarr
+```
+
+With Podman (`ocijail`):
 
 ```sh
 # Pull an image
@@ -321,12 +332,15 @@ podman pull ghcr.io/daemonless/radarr:latest
 
 # Run with PUID/PGID mapping
 podman run -d --name radarr \
-  -e PUID=1000 -e PGID=1000 \
-  -v /data/radarr:/config \
-  -v /media:/media \
+  -p 7878:7878 \
+  --annotation org.freebsd.jail.allow.mlock=true \
+  -e PUID=1000 -e PGID=1000 -e TZ=UTC \
+  -v /containers/radarr:/config \
+  -v /path/to/movies:/movies \
+  -v /path/to/downloads:/downloads \
   ghcr.io/daemonless/radarr:latest
 ```
 
 ## License
 
-BSD
+BSD-2-Clause
