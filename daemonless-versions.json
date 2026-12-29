@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-28T23:08:11.689545Z",
+  "last_check": "2026-12-29T07:49:38.935025Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -70,7 +70,7 @@
     },
     "bazarr": {
       "pkg": {
-        "aarch64": "1.6.2",
+        "aarch64": "1.6.3",
         "amd64": "1.6.3"
       },
       "pkg-latest": {
@@ -93,7 +93,7 @@
     },
     "blocky": {
       "pkg": {
-        "aarch64": "0.38.0",
+        "aarch64": "0.39.0",
         "amd64": "0.39.0"
       },
       "pkg-latest": {
@@ -102,7 +102,7 @@
       }
     },
     "bulwark-webmail": {
-      "upstream": "1.26.2"
+      "upstream": "1.26.3"
     },
     "cadcraft": {
       "upstream": "v0.22.1"
@@ -492,6 +492,7 @@
     },
     "jellyfin": {
       "pkg": {
+        "aarch64": "10.11.11_1",
         "amd64": "10.11.11_1"
       },
       "pkg-latest": {
@@ -788,7 +789,7 @@
     },
     "openbao": {
       "pkg": {
-        "aarch64": "2.6.2_5",
+        "aarch64": "2.7.4",
         "amd64": "2.7.4"
       },
       "pkg-latest": {
