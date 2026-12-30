@@ -100,6 +100,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [ERPNext](https://github.com/daemonless/erpnext) | Open source ERP: accounting, inventory, manufacturing, CRM, HR and projects, built on the Frappe framework. |
 | [FreshRSS](https://github.com/daemonless/freshrss) | A self-hosted RSS and Atom feed aggregator with Google Reader and Fever API support. |
 | [ONLYOFFICE Document Server](https://github.com/daemonless/onlyoffice) | Standalone collaborative document, spreadsheet, and presentation editors (.docx, .xlsx, .pptx) for Nextcloud, Seafile, OwnCloud, and other WOPI/API hosts. For a complete office portal with users, files, Projects, CRM, and Calendar, see ONLYOFFICE Workspace. |
+| [SearXNG](https://github.com/daemonless/searxng) | Privacy-respecting, hackable metasearch engine aggregating results from over 70 search services. |
 | [Weavestream](https://github.com/daemonless/weavestream) | Open-source, self-hosted IT documentation and asset management platform built around a relational knowledge model. |
 
 
