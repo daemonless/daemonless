@@ -20,6 +20,7 @@ import http.client
 import json
 import os
 import re
+import shutil
 import socket
 import subprocess
 import sys
@@ -521,12 +522,13 @@ def load_pkg_index(repo_type, major, arch=DEFAULT_ARCH):
 
     yaml_content = None
     max_attempts = 3
+    dl_cmd = 'fetch -4 -qo -' if shutil.which('fetch') else 'curl -4 -fsSL'
 
     for attempt in range(1, max_attempts + 1):
         for decomp in ("zstd -d", "xz -d"):
             try:
                 result = subprocess.run(
-                    f'fetch -4 -qo - "{pkg_url}" | {decomp} | tar -xOf - packagesite.yaml',
+                    f'{dl_cmd} "{pkg_url}" | {decomp} | tar -xOf - packagesite.yaml',
                     shell=True,
                     capture_output=True,
                     text=True,
