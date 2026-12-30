@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-30T10:18:52.900399Z",
+  "last_check": "2026-12-30T19:57:44.823017Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -1123,6 +1123,16 @@
         }
       }
     },
+    "searxng": {
+      "pkg": {
+        "aarch64": "20261024",
+        "amd64": "20261024"
+      },
+      "pkg-latest": {
+        "aarch64": "20261024_1",
+        "amd64": "20261024_1"
+      }
+    },
     "seaweedfs": {
       "pkg": {
         "aarch64": "4.45_4",
@@ -1148,7 +1158,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.77.0"
+      "upstream": "v0.78.0"
     },
     "sonarr": {
       "pkg": {
@@ -1302,7 +1312,7 @@
       "upstream": "6.0.27"
     },
     "uptime-kuma": {
-      "upstream": "2.5.13"
+      "upstream": "2.5.14"
     },
     "vaultwarden": {
       "pkg": {
