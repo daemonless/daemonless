@@ -82,6 +82,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [MeshCentral](https://github.com/daemonless/meshcentral) | Open-source, self-hosted remote device monitoring and management server with web-based remote desktop, terminal, and file access. |
 | [OpenObserve](https://github.com/daemonless/openobserve) | Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. |
 | [Plausible Analytics](https://github.com/daemonless/plausible) | Privacy-first web analytics: one lightweight script, no cookies, a dashboard anyone can read. Runs with PostgreSQL and ClickHouse. |
+| [Uptime Kuma](https://github.com/daemonless/uptime-kuma) | Self-hosted uptime monitoring tool with a beautiful dashboard, status pages, and multi-channel notifications. |
 | [VictoriaMetrics](https://github.com/daemonless/victoriametrics) | VictoriaMetrics is a fast, cost-effective, and scalable time-series database and monitoring solution. It is a drop-in replacement for Prometheus storage with low memory usage. |
 
 
@@ -100,6 +101,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [AFFiNE](https://github.com/daemonless/affine) | AFFiNE is an open-source, privacy-first, local-first knowledge management and collaboration tool. |
 | [ERPNext](https://github.com/daemonless/erpnext) | Open source ERP: accounting, inventory, manufacturing, CRM, HR and projects, built on the Frappe framework. |
 | [FreshRSS](https://github.com/daemonless/freshrss) | A self-hosted RSS and Atom feed aggregator with Google Reader and Fever API support. |
+| [Mealie](https://github.com/daemonless/mealie) | Intuitive self-hosted recipe management app designed to be the best recipe management experience on the web. |
 | [ONLYOFFICE Document Server](https://github.com/daemonless/onlyoffice) | Standalone collaborative document, spreadsheet, and presentation editors (.docx, .xlsx, .pptx) for Nextcloud, Seafile, OwnCloud, and other WOPI/API hosts. For a complete office portal with users, files, Projects, CRM, and Calendar, see ONLYOFFICE Workspace. |
 | [SearXNG](https://github.com/daemonless/searxng) | Privacy-respecting, hackable metasearch engine aggregating results from over 70 search services. |
 | [Starbase 80](https://github.com/daemonless/starbase-80) | A nice looking static homepage and app grid for your services and links, with zero client-side JavaScript and instant page loads. |
@@ -289,7 +291,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [Homepage](https://github.com/daemonless/homepage) | Modern, fully static, fast, secure and highly customizable application dashboard with integrations for over 100 services. |
 | [Jellyfin FFmpeg](https://github.com/daemonless/jellyfin-ffmpeg) | FFmpeg with the Jellyfin patch set for HDR tone mapping (the SIMD-optimized tonemapx / libplacebo filters) on FreeBSD. `latest` / `8` is the 8.x line (`jellyfin-ffmpeg8`); `7` is the 7.x line (`jellyfin-ffmpeg7`). In every tag `ffmpeg` / `ffprobe` point at that line's binaries. Standalone CLI image, not a service. |
 | [LanguageTool](https://github.com/daemonless/languagetool) | LanguageTool is an open-source proofreading tool for English, French, German, Spanish, Portuguese, Dutch, and many other languages. It detects grammar, style, and spelling errors that a simple spell checker cannot find, such as subject-verb agreement problems, incorrect articles, and commonly confused words. |
-| [Mealie](https://github.com/daemonless/mealie) | Intuitive self-hosted recipe management app designed to be the best recipe management experience on the web. |
 | [NetBox](https://github.com/daemonless/netbox) | Network source of truth (IPAM/DCIM), built from the upstream NetBox release. |
 | [Nextcloud](https://github.com/daemonless/nextcloud) | Online collaboration platform providing groupware capabilities by default, extensible with additional apps. |
 | [NocoDB](https://github.com/daemonless/nocodb) | Free and self-hostable Airtable alternative — turn any database into a smart spreadsheet. |
@@ -304,7 +305,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [Stirling-PDF](https://github.com/daemonless/stirling-pdf) | Locally hosted web application for performing various operations on PDF files — merge, split, compress, convert, OCR, and more. |
 | [Thelounge](https://github.com/daemonless/thelounge) | The self-hosted web IRC client on FreeBSD. |
 | [UniFi Network](https://github.com/daemonless/unifi) | Ubiquiti UniFi Network Application for managing UniFi access points, switches, and gateways. |
-| [Uptime Kuma](https://github.com/daemonless/uptime-kuma) | Self-hosted uptime monitoring tool with a beautiful dashboard, status pages, and multi-channel notifications. |
 | [Vaultwarden](https://github.com/daemonless/vaultwarden) | Lightweight Bitwarden-compatible password manager server — self-host your passwords, secrets, and secure notes. |
 | [Versitygw](https://github.com/daemonless/versitygw) | Versitygw on FreeBSD. |
 | [k9s](https://github.com/daemonless/k9s) | k9s, the Kubernetes terminal UI, with kubectl, on FreeBSD. Mount your kubeconfig and run it interactively. |
