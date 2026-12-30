@@ -38,40 +38,22 @@ jobs:
           echo "Previous service count: $COUNT"
           echo "count=$COUNT" >> "$GITHUB_OUTPUT"
 
-      - name: Check versions in FreeBSD VM
-        uses: vmactions/freebsd-vm@v1.6.1
+      - name: Check versions
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ALLOW_SHRINK: ${{ inputs.allow_shrink || false }}
-        with:
-          release: "15.1"
-          usesh: true
-          vnc-password: ${{ secrets.VNC_PASSWORD }}
-          copyback: true
-          envs: 'GITHUB_TOKEN ALLOW_SHRINK'
-          prepare: |
-            # Configure both quarterly and latest repos for version checking
-            # Use https:// instead of pkg+http:// to avoid SRV lookup issues
-            # 15.x names its default repos FreeBSD-ports and FreeBSD-ports-kmods
-            mkdir -p /usr/local/etc/pkg/repos
-            printf 'FreeBSD-ports: { enabled: no }\nFreeBSD-ports-kmods: { enabled: no }\n' > /usr/local/etc/pkg/repos/FreeBSD.conf
-            echo 'FreeBSD-quarterly: { url: "https://pkg.FreeBSD.org/${ABI}/quarterly", enabled: yes }' > /usr/local/etc/pkg/repos/quarterly.conf
-            echo 'FreeBSD-latest: { url: "https://pkg.FreeBSD.org/${ABI}/latest", enabled: yes }' > /usr/local/etc/pkg/repos/latest.conf
-            pkg update -f
-            # One repo for pkg's self-upgrade and the tools: with several, the
-            # self-upgrade looped until the job was killed (2026-11-17).
-            pkg upgrade -y -r FreeBSD-latest pkg
-            pkg install -y -r FreeBSD-latest python3 devel/py-pyyaml jq
-          run: |
-            set -eu
-            EXTRA_ARGS=""
-            if [ "${ALLOW_SHRINK:-false}" = "true" ]; then
-              EXTRA_ARGS="--allow-shrink"
-            fi
-            python3 scripts/generate_versions.py \
-              --previous daemonless-versions.json \
-              --output daemonless-versions.new.json \
-              ${EXTRA_ARGS}
+        run: |
+          set -eu
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq python3-yaml zstd jq curl
+          EXTRA_ARGS=""
+          if [ "${ALLOW_SHRINK:-false}" = "true" ]; then
+            EXTRA_ARGS="--allow-shrink"
+          fi
+          python3 scripts/generate_versions.py \
+            --previous daemonless-versions.json \
+            --output daemonless-versions.new.json \
+            ${EXTRA_ARGS}
 
       - name: Validate generated daemonless-versions.json
         env:
