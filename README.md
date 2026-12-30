@@ -67,6 +67,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | Image | Description |
 |-------|-------------|
 | [BirdNET-Go](https://github.com/daemonless/birdnet-go) | Self-hosted realtime soundscape analyzer for birds and wildlife powered by BirdNET, ONNX Runtime, and OpenVINO. |
+| [NodeCast TV](https://github.com/daemonless/nodecast-tv) | Self-hosted web IPTV player for Live TV, Movies, and Series from Xtream Codes or M3U providers with EPG, server-side favorites, and FFmpeg transcoding. |
 | [PerchFrame](https://github.com/daemonless/perchframe) | Living backyard bird picture frame and multi-frame display hub for BirdNET-Go, BirdNET-Pi, BirdWeather, and Frigate, with four curated art packs and a built-in WebUSB Android Kiosk flasher. |
 | [go2rtc](https://github.com/daemonless/go2rtc) | Ultimate camera streaming application with support for RTSP, RTMP, HTTP-FLV, WebRTC, MSE, HLS, MP4, MJPEG, HomeKit, and FFmpeg. |
 
@@ -101,6 +102,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [FreshRSS](https://github.com/daemonless/freshrss) | A self-hosted RSS and Atom feed aggregator with Google Reader and Fever API support. |
 | [ONLYOFFICE Document Server](https://github.com/daemonless/onlyoffice) | Standalone collaborative document, spreadsheet, and presentation editors (.docx, .xlsx, .pptx) for Nextcloud, Seafile, OwnCloud, and other WOPI/API hosts. For a complete office portal with users, files, Projects, CRM, and Calendar, see ONLYOFFICE Workspace. |
 | [SearXNG](https://github.com/daemonless/searxng) | Privacy-respecting, hackable metasearch engine aggregating results from over 70 search services. |
+| [Starbase 80](https://github.com/daemonless/starbase-80) | A nice looking static homepage and app grid for your services and links, with zero client-side JavaScript and instant page loads. |
 | [Weavestream](https://github.com/daemonless/weavestream) | Open-source, self-hosted IT documentation and asset management platform built around a relational knowledge model. |
 
 
@@ -111,6 +113,13 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [Anubis](https://github.com/daemonless/anubis) | Weighs the soul of incoming HTTP requests using browser-based proof-of-work challenges to protect web apps from AI scrapers. |
 | [Keycloak](https://github.com/daemonless/keycloak) | Open source identity and access management with single sign-on, OpenID Connect, OAuth 2.0 and SAML. |
 | [OpenBao](https://github.com/daemonless/openbao) | Open-source secrets management, encryption, PKI, and key management server (Linux Foundation MPL-2.0 fork of HashiCorp Vault). |
+
+
+### Storage & Backup
+
+| Image | Description |
+|-------|-------------|
+| [FileBrowser Quantum](https://github.com/daemonless/filebrowser-quantum) | Self-hosted web file manager with fast indexed search, granular share controls, and modern authentication (OIDC, LDAP, 2FA). |
 
 
 ### Development
@@ -180,7 +189,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [IPTVnator](https://github.com/daemonless/iptvnator) | Cross-platform IPTV player web app supporting M3U/M3U8 playlists, Xtream Codes, and Stalker portals. |
 | [Jellyfin](https://github.com/daemonless/jellyfin) | Volunteer-built media solution that puts you in control — stream to any device from your own server, with no strings attached. |
 | [Navidrome](https://github.com/daemonless/navidrome) | Modern Music Server and Streamer compatible with Subsonic/Airsonic. |
-| [NodeCast TV](https://github.com/daemonless/nodecast-tv) | Self-hosted web IPTV player for Live TV, Movies, and Series from Xtream Codes or M3U providers with EPG, server-side favorites, and FFmpeg transcoding. |
 | [Plex Media Server](https://github.com/daemonless/plex) | Personal media server that organizes and streams your movie, TV, and music collections to all your devices. |
 | [RetroAssembly](https://github.com/daemonless/retroassembly) | Personal retro game collection cabinet in your browser. Play NES, SNES, Genesis, GBA, and more. |
 | [Stump](https://github.com/daemonless/stump) | A free and open source comics, manga and digital book server with OPDS support. |
@@ -275,7 +283,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [Backrest](https://github.com/daemonless/backrest) | Backrest is a web-accessible backup solution built on top of restic. Backrest provides a WebUI which wraps the restic CLI and makes it easy to create repos, browse snapshots, and restore files. Additionally, Backrest can run in the background and take an opinionated approach to scheduling snapshots and orchestrating repo health operations. |
 | [Bichon](https://github.com/daemonless/bichon) | A lightweight, high-performance Rust email archiver with WebUI. |
 | [FFmpeg](https://github.com/daemonless/ffmpeg) | FFmpeg CLI (audio/video transcoding) on FreeBSD. |
-| [FileBrowser Quantum](https://github.com/daemonless/filebrowser-quantum) | Self-hosted web file manager with fast indexed search, granular share controls, and modern authentication (OIDC, LDAP, 2FA). |
 | [Glance](https://github.com/daemonless/glance) | Fast, lightweight self-hosted dashboard that puts all your feeds and widgets in one place, configured through a single YAML file. |
 | [Heimdall](https://github.com/daemonless/heimdall) | An Application dashboard and launcher — organize all your web apps and services in one place. |
 | [Home Assistant](https://github.com/daemonless/home-assistant) | Open source home automation that puts local control and privacy first. |
@@ -294,7 +301,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [Paperless-ngx](https://github.com/daemonless/paperless-ngx) | A community-supported open-source document management system that transforms your physical documents into a searchable online archive so you can keep, well, less paper. |
 | [Playwright](https://github.com/daemonless/playwright) | Playwright (Chromium) on FreeBSD. Use as a base image for running browser tests. |
 | [SmokePing](https://github.com/daemonless/smokeping) | Network latency monitor with historical graphing — tracks round-trip times and packet loss to your hosts over time. |
-| [Starbase 80](https://github.com/daemonless/starbase-80) | A nice looking static homepage and app grid for your services and links, with zero client-side JavaScript and instant page loads. |
 | [Stirling-PDF](https://github.com/daemonless/stirling-pdf) | Locally hosted web application for performing various operations on PDF files — merge, split, compress, convert, OCR, and more. |
 | [Thelounge](https://github.com/daemonless/thelounge) | The self-hosted web IRC client on FreeBSD. |
 | [UniFi Network](https://github.com/daemonless/unifi) | Ubiquiti UniFi Network Application for managing UniFi access points, switches, and gateways. |
