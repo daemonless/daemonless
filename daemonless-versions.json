@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2026-12-29T20:35:44.454175Z",
+  "last_check": "2026-12-30T10:18:52.900399Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -83,7 +83,7 @@
       "upstream": "v0.22.0"
     },
     "bichon": {
-      "upstream": "2.4.10"
+      "upstream": "2.5.0"
     },
     "birdnet-go": {
       "pkg-latest": {
@@ -486,7 +486,7 @@
       }
     },
     "immich-public-proxy": {
-      "upstream": "4.3.1"
+      "upstream": "4.3.2"
     },
     "immich-server": {
       "upstream": "v4.0.1"
@@ -663,7 +663,7 @@
       }
     },
     "n8n": {
-      "upstream": "2.50.21"
+      "upstream": "2.50.22"
     },
     "navidrome": {
       "pkg": {
@@ -1087,7 +1087,7 @@
         "aarch64": "5.1.3",
         "amd64": "5.1.3"
       },
-      "upstream": "5.2.0"
+      "upstream": "5.2.1"
     },
     "samba": {
       "default": "424",
