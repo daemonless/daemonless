@@ -108,6 +108,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [SearXNG](https://github.com/daemonless/searxng) | Privacy-respecting, hackable metasearch engine aggregating results from over 70 search services. |
 | [Starbase 80](https://github.com/daemonless/starbase-80) | A nice looking static homepage and app grid for your services and links, with zero client-side JavaScript and instant page loads. |
 | [Weavestream](https://github.com/daemonless/weavestream) | Open-source, self-hosted IT documentation and asset management platform built around a relational knowledge model. |
+| [Zensical](https://github.com/daemonless/zensical) | Zensical is a modern static site generator designed to simplify building and maintaining project documentation.  It's built by the creators of Material for MkDocs and shares the same core design principles and philosophy - batteries included, easy to use, with powerful customization options. |
 
 
 ### Security
@@ -131,7 +132,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | Image | Description |
 |-------|-------------|
 | [Hugo](https://github.com/daemonless/hugo) | Fast and flexible static site generator — builds your entire site at creation time rather than on each request. |
-| [Zensical](https://github.com/daemonless/zensical) | Zensical is a modern static site generator designed to simplify building and maintaining project documentation.  It's built by the creators of Material for MkDocs and shares the same core design principles and philosophy - batteries included, easy to use, with powerful customization options. |
 
 
 ### Downloaders
