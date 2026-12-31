@@ -114,6 +114,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [AdGuardHome Sync](https://github.com/daemonless/adguardhome-sync) | Sync AdGuardHome configuration to replica instances. |
 | [Daemonless Reverse Proxy](https://github.com/daemonless/reverse-proxy) | Give every app on your network a real name with HTTPS: radarr.home.lan instead of 192.168.1.20:7878. Set up in a browser, no config files. |
 | [Headscale](https://github.com/daemonless/headscale) | An open source, self-hosted implementation of the Tailscale control server. |
+| [NetBox](https://github.com/daemonless/netbox) | Network source of truth (IPAM/DCIM), built from the upstream NetBox release. |
 | [Technitium DNS Server](https://github.com/daemonless/technitium-dns) | Authoritative and recursive DNS server with network-wide ad blocking, DNS-over-HTTPS, DNS-over-TLS, built-in DHCP, and a web console. |
 | [UniFi OS Server](https://github.com/daemonless/unifi-os-server) | Highly experimental: Ubiquiti UniFi OS Server on FreeBSD — runs the full UniFi management stack (unifi-core, UniFi Network) using FreeBSD jails and linuxulator. |
 
@@ -295,7 +296,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [Glance](https://github.com/daemonless/glance) | Fast, lightweight self-hosted dashboard that puts all your feeds and widgets in one place, configured through a single YAML file. |
 | [Home Assistant](https://github.com/daemonless/home-assistant) | Open source home automation that puts local control and privacy first. |
 | [Jellyfin FFmpeg](https://github.com/daemonless/jellyfin-ffmpeg) | FFmpeg with the Jellyfin patch set for HDR tone mapping (the SIMD-optimized tonemapx / libplacebo filters) on FreeBSD. `latest` / `8` is the 8.x line (`jellyfin-ffmpeg8`); `7` is the 7.x line (`jellyfin-ffmpeg7`). In every tag `ffmpeg` / `ffprobe` point at that line's binaries. Standalone CLI image, not a service. |
-| [NetBox](https://github.com/daemonless/netbox) | Network source of truth (IPAM/DCIM), built from the upstream NetBox release. |
 | [Nextcloud](https://github.com/daemonless/nextcloud) | Online collaboration platform providing groupware capabilities by default, extensible with additional apps. |
 | [OpenCloud-Radicale](https://github.com/daemonless/opencloud-radicale) | A simple CalDAV (calendar) and CardDAV (contact) server. |
 | [OpenSpeedTest](https://github.com/daemonless/openspeedtest) | Self-hosted HTML5 Network Speed Test on FreeBSD. |
