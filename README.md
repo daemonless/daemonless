@@ -19,9 +19,13 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 
 | Image | Description |
 |-------|-------------|
+| [Bichon](https://github.com/daemonless/bichon) | A lightweight, high-performance Rust email archiver with WebUI. |
 | [Eclipse Mosquitto](https://github.com/daemonless/mosquitto) | Open-source Eclipse Mosquitto MQTT broker with WebSockets support for IoT and smart home messaging (Home Assistant, Zigbee2MQTT, Node-RED). |
+| [Homepage](https://github.com/daemonless/homepage) | Modern, fully static, fast, secure and highly customizable application dashboard with integrations for over 100 services. |
+| [Node-RED](https://github.com/daemonless/node-red) | Low-code programming for event-driven applications on FreeBSD. |
 | [Prosody](https://github.com/daemonless/prosody) | Lightweight XMPP chat server, easy to set up and extend. |
 | [Stalwart](https://github.com/daemonless/stalwart) | Stalwart Mail Server is an open-source mail server solution with JMAP, IMAP4, POP3, and SMTP support and a wide range of modern features. It is written in Rust and designed to be secure, fast, robust and scalable. |
+| [Tuwunel](https://github.com/daemonless/tuwunel) | High-performance Matrix homeserver written in Rust with embedded RocksDB storage, built from upstream source for FreeBSD. |
 
 
 ### Base
@@ -59,6 +63,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 
 | Image | Description |
 |-------|-------------|
+| [Playwright](https://github.com/daemonless/playwright) | Playwright (Chromium) on FreeBSD. Use as a base image for running browser tests. |
 | [Sylve](https://github.com/daemonless/sylve) | Modern, open-source management platform for FreeBSD managing Virtual Machines (Bhyve), Jails, and ZFS storage. |
 | [Woodpecker CI](https://github.com/daemonless/woodpecker) | Lightweight CI/CD pipeline server with a built-in agent, integrating with Forgejo, Gitea, GitHub, and GitLab for automated builds and deployments. |
 | [code-server](https://github.com/daemonless/code-server) | VS Code in the browser — run a full development environment on your FreeBSD server and access it from anywhere. |
@@ -68,11 +73,24 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 
 | Image | Description |
 |-------|-------------|
+| [Audiobookshelf](https://github.com/daemonless/audiobookshelf) | Self-hosted audiobook and podcast server. |
 | [BirdNET-Go](https://github.com/daemonless/birdnet-go) | Self-hosted realtime soundscape analyzer for birds and wildlife powered by BirdNET, ONNX Runtime, and OpenVINO. |
+| [Emby](https://github.com/daemonless/emby) | Personal media server with apps on just about every device. |
+| [Grimmory](https://github.com/daemonless/grimmory) | Self-hosted digital library — successor to BookLore, with smart shelves, metadata, Kobo/KOReader sync, OPDS support, and a built-in reader. |
 | [Immich-Cli](https://github.com/daemonless/immich-cli) |  |
+| [Navidrome](https://github.com/daemonless/navidrome) | Modern Music Server and Streamer compatible with Subsonic/Airsonic. |
 | [NodeCast TV](https://github.com/daemonless/nodecast-tv) | Self-hosted web IPTV player for Live TV, Movies, and Series from Xtream Codes or M3U providers with EPG, server-side favorites, and FFmpeg transcoding. |
 | [PerchFrame](https://github.com/daemonless/perchframe) | Living backyard bird picture frame and multi-frame display hub for BirdNET-Go, BirdNET-Pi, BirdWeather, and Frigate, with four curated art packs and a built-in WebUSB Android Kiosk flasher. |
 | [go2rtc](https://github.com/daemonless/go2rtc) | Ultimate camera streaming application with support for RTSP, RTMP, HTTP-FLV, WebRTC, MSE, HLS, MP4, MJPEG, HomeKit, and FFmpeg. |
+
+
+### Media Automation
+
+| Image | Description |
+|-------|-------------|
+| [ReadMeABook](https://github.com/daemonless/readmeabook) | Audiobook request and management platform with AI recommendations. |
+| [SABnzbd](https://github.com/daemonless/sabnzbd) | Free and easy binary newsreader that automates the downloading and processing of Usenet content. |
+| [Transmission with WireGuard](https://github.com/daemonless/transmission-wireguard) | Transmission BitTorrent client with built-in WireGuard VPN support. |
 
 
 ### Monitoring
@@ -93,6 +111,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 
 | Image | Description |
 |-------|-------------|
+| [AdGuardHome Sync](https://github.com/daemonless/adguardhome-sync) | Sync AdGuardHome configuration to replica instances. |
 | [Daemonless Reverse Proxy](https://github.com/daemonless/reverse-proxy) | Give every app on your network a real name with HTTPS: radarr.home.lan instead of 192.168.1.20:7878. Set up in a browser, no config files. |
 | [Headscale](https://github.com/daemonless/headscale) | An open source, self-hosted implementation of the Tailscale control server. |
 | [Technitium DNS Server](https://github.com/daemonless/technitium-dns) | Authoritative and recursive DNS server with network-wide ad blocking, DNS-over-HTTPS, DNS-over-TLS, built-in DHCP, and a web console. |
@@ -109,6 +128,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [ERPNext](https://github.com/daemonless/erpnext) | Open source ERP: accounting, inventory, manufacturing, CRM, HR and projects, built on the Frappe framework. |
 | [FreshRSS](https://github.com/daemonless/freshrss) | A self-hosted RSS and Atom feed aggregator with Google Reader and Fever API support. |
 | [Heimdall](https://github.com/daemonless/heimdall) | An Application dashboard and launcher — organize all your web apps and services in one place. |
+| [LanguageTool](https://github.com/daemonless/languagetool) | LanguageTool is an open-source proofreading tool for English, French, German, Spanish, Portuguese, Dutch, and many other languages. It detects grammar, style, and spelling errors that a simple spell checker cannot find, such as subject-verb agreement problems, incorrect articles, and commonly confused words. |
 | [Mealie](https://github.com/daemonless/mealie) | Intuitive self-hosted recipe management app designed to be the best recipe management experience on the web. |
 | [NocoDB](https://github.com/daemonless/nocodb) | Free and self-hostable Airtable alternative — turn any database into a smart spreadsheet. |
 | [ONLYOFFICE Document Server](https://github.com/daemonless/onlyoffice) | Standalone collaborative document, spreadsheet, and presentation editors (.docx, .xlsx, .pptx) for Nextcloud, Seafile, OwnCloud, and other WOPI/API hosts. For a complete office portal with users, files, Projects, CRM, and Calendar, see ONLYOFFICE Workspace. |
@@ -125,6 +145,8 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | Image | Description |
 |-------|-------------|
 | [Anubis](https://github.com/daemonless/anubis) | Weighs the soul of incoming HTTP requests using browser-based proof-of-work challenges to protect web apps from AI scrapers. |
+| [ClamAV](https://github.com/daemonless/clamav) | Open-source anti-virus engine: clamd scans files and mail over TCP, with freshclam keeping signatures current. |
+| [CrowdSec](https://github.com/daemonless/crowdsec) | Open-source collaborative intrusion detection and prevention engine (IDS/IPS and AppSec WAF) with crowdsourced threat intelligence. |
 | [Keycloak](https://github.com/daemonless/keycloak) | Open source identity and access management with single sign-on, OpenID Connect, OAuth 2.0 and SAML. |
 | [OpenBao](https://github.com/daemonless/openbao) | Open-source secrets management, encryption, PKI, and key management server (Linux Foundation MPL-2.0 fork of HashiCorp Vault). |
 
@@ -134,6 +156,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | Image | Description |
 |-------|-------------|
 | [FileBrowser Quantum](https://github.com/daemonless/filebrowser-quantum) | Self-hosted web file manager with fast indexed search, granular share controls, and modern authentication (OIDC, LDAP, 2FA). |
+| [OpenCloud](https://github.com/daemonless/opencloud) | OpenCloud is a modern file-sync and share platform. |
 
 
 ### Development
@@ -147,9 +170,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 
 | Image | Description |
 |-------|-------------|
-| [SABnzbd](https://github.com/daemonless/sabnzbd) | Free and easy binary newsreader that automates the downloading and processing of Usenet content. |
 | [Transmission](https://github.com/daemonless/transmission) | Lightweight BitTorrent client with a web UI for managing torrent downloads. |
-| [Transmission with WireGuard](https://github.com/daemonless/transmission-wireguard) | Transmission BitTorrent client with built-in WireGuard VPN support. |
 | [qBittorrent](https://github.com/daemonless/qbittorrent) | Fast, stable BitTorrent client with a feature-rich web UI. Supports DHT, PEX, encryption, magnet links, RSS, IP filtering, and remote management. |
 
 
@@ -158,9 +179,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | Image | Description |
 |-------|-------------|
 | [Authelia](https://github.com/daemonless/authelia-server) | Authelia on FreeBSD. |
-| [ClamAV](https://github.com/daemonless/clamav) | Open-source anti-virus engine: clamd scans files and mail over TCP, with freshclam keeping signatures current. |
 | [Cloudflared](https://github.com/daemonless/cloudflared) | Tunneling daemon that proxies any local webserver through the Cloudflare network without DNS records or firewall changes. |
-| [CrowdSec](https://github.com/daemonless/crowdsec) | Open-source collaborative intrusion detection and prevention engine (IDS/IPS and AppSec WAF) with crowdsourced threat intelligence. |
 | [Daemonless pkg cache](https://github.com/daemonless/pkg-cache) | Managed FreeBSD pkg caching appliance — proxies pkg.FreeBSD.org to speed up package fetches across image builds and insulate them from upstream rate limits/outages. |
 | [Forgejo](https://github.com/daemonless/forgejo) | Forgejo is a self-hosted lightweight software forge |
 | [Forgejo Runner](https://github.com/daemonless/forgejo-runner) | Runs Forgejo Actions jobs natively on FreeBSD, inside the container, for a Forgejo instance. |
@@ -172,7 +191,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [Pocket ID](https://github.com/daemonless/pocket-id) | Simple OpenID Connect and OAuth 2.0 provider that lets users sign in to your applications with passkeys. |
 | [Tailscale](https://github.com/daemonless/tailscale) | Zero-config mesh VPN built on WireGuard — securely connect your devices without port forwarding or firewall changes. |
 | [Traefik](https://github.com/daemonless/traefik) | Modern HTTP reverse proxy and load balancer on FreeBSD. |
-| [Tuwunel](https://github.com/daemonless/tuwunel) | High-performance Matrix homeserver written in Rust with embedded RocksDB storage, built from upstream source for FreeBSD. |
 | [lldap](https://github.com/daemonless/lldap) | This project is a lightweight authentication server that provides an opinionated, simplified LDAP interface for authentication. |
 | [zot](https://github.com/daemonless/zot) | Production-ready, vendor-neutral OCI image registry with a web UI, image search and vulnerability scanning. |
 
@@ -183,11 +201,9 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 |-------|-------------|
 | [Bazarr](https://github.com/daemonless/bazarr) | Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you. |
 | [Dispatcharr](https://github.com/daemonless/dispatcharr) | Dispatcharr — stream dispatching and channel management. |
-| [Grimmory](https://github.com/daemonless/grimmory) | Self-hosted digital library — successor to BookLore, with smart shelves, metadata, Kobo/KOReader sync, OPDS support, and a built-in reader. |
 | [Lidarr](https://github.com/daemonless/lidarr) | Music collection manager for Usenet and BitTorrent users — monitors RSS feeds, grabs, sorts, and renames tracks from your favorite artists. |
 | [Prowlarr](https://github.com/daemonless/prowlarr) | Indexer manager and proxy for Sonarr, Radarr, and other *arr applications — centralizes indexer configuration across your media stack. |
 | [Radarr](https://github.com/daemonless/radarr) | Automated movie collection manager that monitors, grabs, and manages your movie library via Usenet and BitTorrent. |
-| [ReadMeABook](https://github.com/daemonless/readmeabook) | Audiobook request and management platform with AI recommendations. |
 | [Seerr](https://github.com/daemonless/seerr) | Unified media request management (Plex, Jellyfin, Emby) on FreeBSD. |
 | [Sonarr](https://github.com/daemonless/sonarr) | Automated TV series collection manager that monitors, grabs, and manages your TV library via Usenet and BitTorrent. |
 
@@ -196,12 +212,9 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 
 | Image | Description |
 |-------|-------------|
-| [Audiobookshelf](https://github.com/daemonless/audiobookshelf) | Self-hosted audiobook and podcast server. |
 | [Calibre-Web](https://github.com/daemonless/calibre-web) | Calibre-Web is a web app providing a clean interface for browsing, reading, and downloading eBooks using an existing or new Calibre database. |
-| [Emby](https://github.com/daemonless/emby) | Personal media server with apps on just about every device. |
 | [IPTVnator](https://github.com/daemonless/iptvnator) | Cross-platform IPTV player web app supporting M3U/M3U8 playlists, Xtream Codes, and Stalker portals. |
 | [Jellyfin](https://github.com/daemonless/jellyfin) | Volunteer-built media solution that puts you in control — stream to any device from your own server, with no strings attached. |
-| [Navidrome](https://github.com/daemonless/navidrome) | Modern Music Server and Streamer compatible with Subsonic/Airsonic. |
 | [Plex Media Server](https://github.com/daemonless/plex) | Personal media server that organizes and streams your movie, TV, and music collections to all your devices. |
 | [RetroAssembly](https://github.com/daemonless/retroassembly) | Personal retro game collection cabinet in your browser. Play NES, SNES, Genesis, GBA, and more. |
 | [Stump](https://github.com/daemonless/stump) | A free and open source comics, manga and digital book server with OPDS support. |
@@ -214,7 +227,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | Image | Description |
 |-------|-------------|
 | [AdGuard Home](https://github.com/daemonless/adguardhome) | Network-wide ad and tracker blocking DNS server. Covers all devices on your network with no client-side software — includes DoH, DoT, DoQ, and a built-in DHCP server. |
-| [AdGuardHome Sync](https://github.com/daemonless/adguardhome-sync) | Sync AdGuardHome configuration to replica instances. |
 | [Blocky](https://github.com/daemonless/blocky) | Fast and lightweight DNS proxy and ad-blocker for the local network, on FreeBSD. |
 | [Caddy](https://github.com/daemonless/caddy) | Fast, multi-platform web server and reverse proxy with automatic HTTPS, written in Go. |
 | [Garage](https://github.com/daemonless/garage) | Lightweight, geo-distributed S3-compatible object storage service designed for self-hosting on commodity hardware. |
@@ -279,22 +291,16 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | Image | Description |
 |-------|-------------|
 | [Backrest](https://github.com/daemonless/backrest) | Backrest is a web-accessible backup solution built on top of restic. Backrest provides a WebUI which wraps the restic CLI and makes it easy to create repos, browse snapshots, and restore files. Additionally, Backrest can run in the background and take an opinionated approach to scheduling snapshots and orchestrating repo health operations. |
-| [Bichon](https://github.com/daemonless/bichon) | A lightweight, high-performance Rust email archiver with WebUI. |
 | [FFmpeg](https://github.com/daemonless/ffmpeg) | FFmpeg CLI (audio/video transcoding) on FreeBSD. |
 | [Glance](https://github.com/daemonless/glance) | Fast, lightweight self-hosted dashboard that puts all your feeds and widgets in one place, configured through a single YAML file. |
 | [Home Assistant](https://github.com/daemonless/home-assistant) | Open source home automation that puts local control and privacy first. |
-| [Homepage](https://github.com/daemonless/homepage) | Modern, fully static, fast, secure and highly customizable application dashboard with integrations for over 100 services. |
 | [Jellyfin FFmpeg](https://github.com/daemonless/jellyfin-ffmpeg) | FFmpeg with the Jellyfin patch set for HDR tone mapping (the SIMD-optimized tonemapx / libplacebo filters) on FreeBSD. `latest` / `8` is the 8.x line (`jellyfin-ffmpeg8`); `7` is the 7.x line (`jellyfin-ffmpeg7`). In every tag `ffmpeg` / `ffprobe` point at that line's binaries. Standalone CLI image, not a service. |
-| [LanguageTool](https://github.com/daemonless/languagetool) | LanguageTool is an open-source proofreading tool for English, French, German, Spanish, Portuguese, Dutch, and many other languages. It detects grammar, style, and spelling errors that a simple spell checker cannot find, such as subject-verb agreement problems, incorrect articles, and commonly confused words. |
 | [NetBox](https://github.com/daemonless/netbox) | Network source of truth (IPAM/DCIM), built from the upstream NetBox release. |
 | [Nextcloud](https://github.com/daemonless/nextcloud) | Online collaboration platform providing groupware capabilities by default, extensible with additional apps. |
-| [Node-RED](https://github.com/daemonless/node-red) | Low-code programming for event-driven applications on FreeBSD. |
-| [OpenCloud](https://github.com/daemonless/opencloud) | OpenCloud is a modern file-sync and share platform. |
 | [OpenCloud-Radicale](https://github.com/daemonless/opencloud-radicale) | A simple CalDAV (calendar) and CardDAV (contact) server. |
 | [OpenSpeedTest](https://github.com/daemonless/openspeedtest) | Self-hosted HTML5 Network Speed Test on FreeBSD. |
 | [Organizr](https://github.com/daemonless/organizr) | HTPC/Homelab Services Organizer on FreeBSD. |
 | [Paperless-ngx](https://github.com/daemonless/paperless-ngx) | A community-supported open-source document management system that transforms your physical documents into a searchable online archive so you can keep, well, less paper. |
-| [Playwright](https://github.com/daemonless/playwright) | Playwright (Chromium) on FreeBSD. Use as a base image for running browser tests. |
 | [SmokePing](https://github.com/daemonless/smokeping) | Network latency monitor with historical graphing — tracks round-trip times and packet loss to your hosts over time. |
 | [Stirling-PDF](https://github.com/daemonless/stirling-pdf) | Locally hosted web application for performing various operations on PDF files — merge, split, compress, convert, OCR, and more. |
 | [Thelounge](https://github.com/daemonless/thelounge) | The self-hosted web IRC client on FreeBSD. |
