@@ -104,6 +104,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [FreshRSS](https://github.com/daemonless/freshrss) | A self-hosted RSS and Atom feed aggregator with Google Reader and Fever API support. |
 | [Heimdall](https://github.com/daemonless/heimdall) | An Application dashboard and launcher — organize all your web apps and services in one place. |
 | [Mealie](https://github.com/daemonless/mealie) | Intuitive self-hosted recipe management app designed to be the best recipe management experience on the web. |
+| [NocoDB](https://github.com/daemonless/nocodb) | Free and self-hostable Airtable alternative — turn any database into a smart spreadsheet. |
 | [ONLYOFFICE Document Server](https://github.com/daemonless/onlyoffice) | Standalone collaborative document, spreadsheet, and presentation editors (.docx, .xlsx, .pptx) for Nextcloud, Seafile, OwnCloud, and other WOPI/API hosts. For a complete office portal with users, files, Projects, CRM, and Calendar, see ONLYOFFICE Workspace. |
 | [SearXNG](https://github.com/daemonless/searxng) | Privacy-respecting, hackable metasearch engine aggregating results from over 70 search services. |
 | [Starbase 80](https://github.com/daemonless/starbase-80) | A nice looking static homepage and app grid for your services and links, with zero client-side JavaScript and instant page loads. |
@@ -293,7 +294,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [LanguageTool](https://github.com/daemonless/languagetool) | LanguageTool is an open-source proofreading tool for English, French, German, Spanish, Portuguese, Dutch, and many other languages. It detects grammar, style, and spelling errors that a simple spell checker cannot find, such as subject-verb agreement problems, incorrect articles, and commonly confused words. |
 | [NetBox](https://github.com/daemonless/netbox) | Network source of truth (IPAM/DCIM), built from the upstream NetBox release. |
 | [Nextcloud](https://github.com/daemonless/nextcloud) | Online collaboration platform providing groupware capabilities by default, extensible with additional apps. |
-| [NocoDB](https://github.com/daemonless/nocodb) | Free and self-hostable Airtable alternative — turn any database into a smart spreadsheet. |
 | [Node-RED](https://github.com/daemonless/node-red) | Low-code programming for event-driven applications on FreeBSD. |
 | [OpenCloud](https://github.com/daemonless/opencloud) | OpenCloud is a modern file-sync and share platform. |
 | [OpenCloud-Radicale](https://github.com/daemonless/opencloud-radicale) | A simple CalDAV (calendar) and CardDAV (contact) server. |
