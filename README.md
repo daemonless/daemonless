@@ -20,6 +20,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | Image | Description |
 |-------|-------------|
 | [Eclipse Mosquitto](https://github.com/daemonless/mosquitto) | Open-source Eclipse Mosquitto MQTT broker with WebSockets support for IoT and smart home messaging (Home Assistant, Zigbee2MQTT, Node-RED). |
+| [Prosody](https://github.com/daemonless/prosody) | Lightweight XMPP chat server, easy to set up and extend. |
 
 
 ### Base
@@ -101,6 +102,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [AFFiNE](https://github.com/daemonless/affine) | AFFiNE is an open-source, privacy-first, local-first knowledge management and collaboration tool. |
 | [ERPNext](https://github.com/daemonless/erpnext) | Open source ERP: accounting, inventory, manufacturing, CRM, HR and projects, built on the Frappe framework. |
 | [FreshRSS](https://github.com/daemonless/freshrss) | A self-hosted RSS and Atom feed aggregator with Google Reader and Fever API support. |
+| [Heimdall](https://github.com/daemonless/heimdall) | An Application dashboard and launcher — organize all your web apps and services in one place. |
 | [Mealie](https://github.com/daemonless/mealie) | Intuitive self-hosted recipe management app designed to be the best recipe management experience on the web. |
 | [ONLYOFFICE Document Server](https://github.com/daemonless/onlyoffice) | Standalone collaborative document, spreadsheet, and presentation editors (.docx, .xlsx, .pptx) for Nextcloud, Seafile, OwnCloud, and other WOPI/API hosts. For a complete office portal with users, files, Projects, CRM, and Calendar, see ONLYOFFICE Workspace. |
 | [SearXNG](https://github.com/daemonless/searxng) | Privacy-respecting, hackable metasearch engine aggregating results from over 70 search services. |
@@ -210,7 +212,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [Garage](https://github.com/daemonless/garage) | Lightweight, geo-distributed S3-compatible object storage service designed for self-hosting on commodity hardware. |
 | [Grafana](https://github.com/daemonless/grafana) | Grafana is an open source and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. |
 | [Headscale](https://github.com/daemonless/headscale) | An open source, self-hosted implementation of the Tailscale control server. |
-| [Prosody](https://github.com/daemonless/prosody) | Lightweight XMPP chat server, easy to set up and extend. |
 | [RustFS](https://github.com/daemonless/rustfs) | High-performance, distributed S3-compatible object storage system written in Rust with an integrated web management console. |
 | [Samba](https://github.com/daemonless/samba) | SMB/CIFS file sharing and Active Directory compatible Domain Controller for FreeBSD. |
 | [SeaweedFS](https://github.com/daemonless/seaweedfs) | SeaweedFS is a fast distributed storage system for blobs, objects, files, and a data lake, scaling to billions of files. It provides an S3 API, POSIX FUSE mount, WebDAV, and a Filer with cross-cluster active-active replication. |
@@ -286,7 +287,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [Bichon](https://github.com/daemonless/bichon) | A lightweight, high-performance Rust email archiver with WebUI. |
 | [FFmpeg](https://github.com/daemonless/ffmpeg) | FFmpeg CLI (audio/video transcoding) on FreeBSD. |
 | [Glance](https://github.com/daemonless/glance) | Fast, lightweight self-hosted dashboard that puts all your feeds and widgets in one place, configured through a single YAML file. |
-| [Heimdall](https://github.com/daemonless/heimdall) | An Application dashboard and launcher — organize all your web apps and services in one place. |
 | [Home Assistant](https://github.com/daemonless/home-assistant) | Open source home automation that puts local control and privacy first. |
 | [Homepage](https://github.com/daemonless/homepage) | Modern, fully static, fast, secure and highly customizable application dashboard with integrations for over 100 services. |
 | [Jellyfin FFmpeg](https://github.com/daemonless/jellyfin-ffmpeg) | FFmpeg with the Jellyfin patch set for HDR tone mapping (the SIMD-optimized tonemapx / libplacebo filters) on FreeBSD. `latest` / `8` is the 8.x line (`jellyfin-ffmpeg8`); `7` is the 7.x line (`jellyfin-ffmpeg7`). In every tag `ffmpeg` / `ffprobe` point at that line's binaries. Standalone CLI image, not a service. |
