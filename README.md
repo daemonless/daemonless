@@ -38,6 +38,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [FreeBSD Base (exec)](https://github.com/daemonless/base-exec) | FreeBSD base image for single-process containers: /init runs the setup, then execs the app; runs as root (PUID/PGID) or any user (podman --user, Kubernetes runAsUser) |
 | [FreeBSD Base (rcd)](https://github.com/daemonless/base-rcd) | FreeBSD base image for multi-service containers, supervised by rcd(8) units in /usr/local/etc/rcd.d (PUID/PGID) |
 | [FreeBSD Base Core](https://github.com/daemonless/base-core) | Minimal FreeBSD base image without service supervision. Foundation for CLI tools and non-daemon containers. |
+| [GUI Base](https://github.com/daemonless/gui-base) | Shared FreeBSD base image for web-streamed desktop applications using Xpra HTML5, Openbox, PulseAudio, and Nginx. |
 | [Nginx Base](https://github.com/daemonless/nginx-base) | Shared base image for Nginx-based applications. |
 | [Node.js](https://github.com/daemonless/node) | JavaScript runtime built on Chrome's V8 engine, with npm included for building and running Node.js applications. |
 | [Python](https://github.com/daemonless/python) | Python is an interpreted object-oriented programming language, and is often compared to Tcl, Perl or Scheme. |
