@@ -69,6 +69,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | Image | Description |
 |-------|-------------|
 | [Daemonless pkg cache](https://github.com/daemonless/pkg-cache) | Managed FreeBSD pkg caching appliance — proxies pkg.FreeBSD.org to speed up package fetches across image builds and insulate them from upstream rate limits/outages. |
+| [Forgejo](https://github.com/daemonless/forgejo) | Forgejo is a self-hosted lightweight software forge |
 | [Forgejo Runner](https://github.com/daemonless/forgejo-runner) | Runs Forgejo Actions jobs natively on FreeBSD, inside the container, for a Forgejo instance. |
 | [Gitea](https://github.com/daemonless/gitea) | Lightweight self-hosted Git service — a community managed fork of Gogs written in Go. |
 | [Hugo](https://github.com/daemonless/hugo) | Fast and flexible static site generator — builds your entire site at creation time rather than on each request. |
@@ -188,6 +189,7 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [Bulwark Webmail](https://github.com/daemonless/bulwark-webmail) | Modern self-hosted webmail client for Stalwart Mail Server, powered by JMAP. |
 | [CADCraft](https://github.com/daemonless/cadcraft) | Open-source, clean-room AutoCAD-style computer-aided design and drafting in Rust, served as a WebAssembly web app on FreeBSD. |
 | [Chromium](https://github.com/daemonless/chromium) | Open-source web browser streamed natively from FreeBSD over Xpra HTML5 with optional GPU acceleration. |
+| [Craft Anything](https://github.com/daemonless/craft-anything) | See how any website, app or game works, then have AI build your own version; an open-source, clean-room engine in pure Rust, served as a WebAssembly web app on FreeBSD. |
 | [DeckCraft](https://github.com/daemonless/deckcraft) | Open-source, clean-room reimplementation of Microsoft PowerPoint in Rust, served as a WebAssembly web app on FreeBSD. |
 | [DesignCraft](https://github.com/daemonless/designcraft) | Open-source, clean-room reimplementation of Adobe InDesign in Rust, served as a WebAssembly web app on FreeBSD. |
 | [ERPNext](https://github.com/daemonless/erpnext) | Open source ERP: accounting, inventory, manufacturing, CRM, HR and projects, built on the Frappe framework. |
@@ -256,20 +258,6 @@ Native FreeBSD OCI container images, multi-service stacks, and network appliance
 | [SeaweedFS](https://github.com/daemonless/seaweedfs) | SeaweedFS is a fast distributed storage system for blobs, objects, files, and a data lake, scaling to billions of files. It provides an S3 API, POSIX FUSE mount, WebDAV, and a Filer with cross-cluster active-active replication. |
 | [Syncthing](https://github.com/daemonless/syncthing) | Syncthing replaces proprietary sync and cloud services with something open, trustworthy and decentralized. Your data is your data alone and you deserve to choose where it is stored, if it is shared with some third party and how it's transmitted over the Internet. |
 | [Versitygw](https://github.com/daemonless/versitygw) | Versitygw on FreeBSD. |
-
-
-### Infrastructure
-
-| Image | Description |
-|-------|-------------|
-| [Forgejo](https://github.com/daemonless/forgejo) | Forgejo is a self-hosted lightweight software forge |
-
-
-### Productivity
-
-| Image | Description |
-|-------|-------------|
-| [Craft Anything](https://github.com/daemonless/craft-anything) | See how any website, app or game works, then have AI build your own version; an open-source, clean-room engine in pure Rust, served as a WebAssembly web app on FreeBSD. |
 
 
 
