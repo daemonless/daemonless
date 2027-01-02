@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2027-01-01T20:35:27.990226Z",
+  "last_check": "2027-01-02T07:17:46.132411Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -327,7 +327,7 @@
       "upstream": "v0.20.0"
     },
     "grimmory": {
-      "upstream": "v3.7.0"
+      "upstream": "v3.7.1"
     },
     "haproxy": {
       "default": "3.4",
@@ -443,7 +443,7 @@
         "aarch64": "2.10.0_1",
         "amd64": "2.10.0_1"
       },
-      "upstream": "v2.11.0"
+      "upstream": "v2.11.1"
     },
     "hugo": {
       "pkg": {
@@ -1293,7 +1293,7 @@
         "aarch64": "2.1.1",
         "amd64": "2.1.1"
       },
-      "upstream": "v2.1.1"
+      "upstream": "v2.1.2"
     },
     "ubooquity": {
       "upstream": "3.1.0"
@@ -1400,7 +1400,7 @@
         "aarch64": "0.1.7",
         "amd64": "0.1.8"
       },
-      "upstream": "0.1.8"
+      "upstream": "0.1.9"
     },
     "zot": {
       "pkg": {
