@@ -3,7 +3,7 @@
     "amd64",
     "aarch64"
   ],
-  "last_check": "2027-01-02T07:17:46.132411Z",
+  "last_check": "2027-01-02T18:47:16.561801Z",
   "schema_version": 2,
   "services": {
     "actual": {
@@ -280,7 +280,7 @@
       }
     },
     "freshrss": {
-      "upstream": "1.31.1"
+      "upstream": "1.31.2"
     },
     "garage": {
       "pkg": {
@@ -1159,7 +1159,7 @@
       }
     },
     "solidcraft": {
-      "upstream": "v0.80.0"
+      "upstream": "v0.81.0"
     },
     "sonarr": {
       "pkg": {
